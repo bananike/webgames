@@ -55,6 +55,12 @@ form{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-
 
 .consumable-panel .buff-value{display:block;margin:4px 0 2px;color:#e8c484;font-weight:700;font-size:13px}
 .consumable-panel .buff-stack{display:block;color:#b9c0b4;margin:2px 0;font-size:12px;overflow-wrap:anywhere}
+.catalog-nav{position:sticky;top:0;z-index:3;height:46px;flex-wrap:nowrap;background:var(--page)}
+.catalog-nav a{white-space:nowrap}
+.catalog-controls{position:sticky;top:46px;z-index:2;display:flow-root;background:var(--page);padding:4px 0 10px;max-height:50dvh;overflow:auto}
+.catalog-controls .stats{margin:10px 0 12px}
+.catalog-controls + :is(.notes,.stat-legend){margin-top:8px}
+@media(max-width:440px){.catalog-nav a{padding-inline:9px}.catalog-controls form{padding:10px;gap:8px}.catalog-controls :is(button,input,select){min-height:36px;padding-block:4px}}
 </style>
 </head>
 <body><main>
@@ -68,6 +74,7 @@ form{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-
   <a href="#all" data-panel="all">전체 아이템</a>
 </nav>
 <section id="equipment">
+<div class="catalog-controls">
 <section class="stats" aria-label="도감 집계">
 <span><strong id="row-count"></strong>장비·탄약 행</span><span><strong id="image-count"></strong>고유 이미지</span><span><strong id="missing-count"></strong>이미지 미매칭</span><span><strong id="name-count"></strong>한국어명 미확인</span>
 </section>
@@ -78,6 +85,7 @@ form{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-
 <div><label for="weapon-type">무기 종류</label><select id="weapon-type"><option value="">모든 무기 종류</option></select></div><div><label for="job">착용 직업</label><select id="job"><option value="">모든 직업</option><option value="pet">펫 전용</option><option value="ammo">탄약 선택</option><option value="restricted">일반 캐릭터 착용 불가</option></select></div><div><label for="state">아이콘 상태</label><select id="state"><option value="">모든 상태</option><option value="shared">공용 아이콘</option><option value="unique">단독 아이콘</option><option value="missing">이미지 미매칭</option><option value="namegap">한국어명 미확인</option></select></div>
 <button type="reset">초기화</button>
 </form>
+</div>
 <p class="stat-legend"><strong>수치 읽기</strong> · 0은 DB에 기록된 값, —는 해당 없음, 미기재는 DB의 빈 값입니다. AC는 음수일수록 방어가 좋아집니다. 명중·추가타격 등에서 +는 증가, -는 감소입니다. 표는 기본 DB 수치이며 강화·세트 효과·별도 발동은 따로 적용됩니다. 아이콘은 인벤토리용입니다.</p>
 <div class="summary"><output id="results" aria-live="polite"></output><span class="hint">공용 표시는 DB 전체에서 같은 아이콘을 쓰는 품목 수입니다.</span></div>
 <div class="table-wrap" tabindex="0" aria-label="장비 목록">
@@ -86,6 +94,7 @@ form{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-
 <footer class="foot"><span>2026-12-05 읽기 스냅숏</span></footer>
 </section>
 <section id="consumables" class="consumable-panel" hidden>
+<div class="catalog-controls">
 <div class="stats" aria-label="목록 집계">
 <span><strong id="cm-total"></strong>기타 아이템</span><span><strong id="cm-known"></strong>사용 확인</span><span><strong id="cm-endless"></strong>무한품</span>
 </div>
@@ -99,6 +108,7 @@ form{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-
 <div><label for="cm-use">사용 방식</label><select id="cm-use"><option value="">모든 수량 방식</option><option value="endless">무한품</option><option value="charge">충전 사용</option><option value="one">소모 확인</option><option value="buff">버프 변화 확인</option></select></div>
 <button type="reset">초기화</button>
 </form>
+</div>
 <p class="notes">확인 목록에서 검색을 시작하면 모든 상태에서 찾습니다. 가속 배율은 서버가 계산하는 행동 간격 기준입니다. 기본 지속은 새로 사용할 때의 값이며 누적과 사용 조건이 따로 적용될 수 있습니다. 재사용 대기는 지속 시간과 별개입니다.</p>
 <p id="cm-learn-note" class="notes" hidden>표의 레벨은 아이템 직접 사용 기준입니다. 기초 마법의 NPC 학습은 아데나로 배우는 별도 경로입니다. 이미 배운 기술도 조건을 충족해 다시 사용하면 아이템이 소모됩니다.</p>
 <p id="cm-results" class="results" aria-live="polite"></p>
@@ -106,11 +116,13 @@ form{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-
 <noscript>목록과 필터를 표시하려면 자바스크립트가 필요합니다.</noscript>
 </section>
 <section id="all" class="consumable-panel" hidden>
+<div class="catalog-controls">
   <form id="all-filter" role="search">
     <div class="search"><label for="all-query">전체 아이템 검색</label><input type="search" id="all-query" placeholder="예: 단검, 무한, id:591103" autocomplete="off"></div>
     <div><label for="all-kind">목록 구분</label><select id="all-kind"><option value="">모든 아이템</option><option value="equipment">장비</option><option value="consumables">기타 아이템</option></select></div>
     <button type="reset">초기화</button>
   </form>
+</div>
   <p class="notes">아이템 ID 오름차순입니다. 장비와 기타 아이템 양쪽에서 조회되는 탄약·펫 장비는 한 번만 표시합니다.</p>
   <p id="all-results" class="results" aria-live="polite"></p>
   <ul class="entries" id="all-items" aria-label="전체 아이템"></ul>
