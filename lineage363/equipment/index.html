@@ -365,7 +365,11 @@ function filter(){
   render();
 }
 query.addEventListener("input",()=>{if(query.value.trim()&&status.value==="확인")status.value="";filter();});
-for(const e of [kind,status,use])e.addEventListener("change",filter);
+kind.addEventListener("change",()=>{
+  if(status.value==="확인" && kind.value && !rows.some(r=>r.kind===kind.value && r.status==="확인"))status.value="";
+  filter();
+});
+for(const e of [status,use])e.addEventListener("change",filter);
 el("filter").addEventListener("submit",e=>{e.preventDefault();filter();});
 el("filter").addEventListener("reset",()=>setTimeout(filter,0));
 document.addEventListener("catalog:show",e=>{if(e.detail==="consumables"&&!ready)filter();});
