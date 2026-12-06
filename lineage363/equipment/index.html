@@ -85,12 +85,26 @@ form{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-
   .npc-motion-list th:first-child{width:2.7em}
 }
 
-.npc-entries .npc-thumb{display:grid;place-items:center;width:52px;height:52px;flex:0 0 52px;overflow:hidden;border:1px solid var(--line);border-radius:7px;background:var(--deep);color:var(--sub);font-size:.67rem;line-height:1.25;text-align:center}
-.npc-entries .npc-thumb img{display:block;width:100%;height:100%;object-fit:contain;image-rendering:pixelated;padding:2px}
+.npc-entries .npc-thumb{display:grid;place-items:center;width:68px;height:68px;flex:0 0 68px;overflow:hidden;border:1px solid var(--line);border-radius:7px;background:#181e1b;color:var(--sub);font-size:.67rem;line-height:1.25;text-align:center}
+.npc-entries .npc-thumb img{display:block;width:100%;height:100%;box-sizing:border-box;min-width:0;min-height:0;object-fit:contain;object-position:center bottom;image-rendering:pixelated;padding:4px}
 .npc-entries .npc-thumb span{padding:1px;white-space:normal;overflow-wrap:anywhere}
 .npc-source{margin:8px 0;color:var(--sub);font-size:.85rem}.npc-source>summary{cursor:pointer}.npc-source p{padding:5px 0}
 @media(max-width:440px){
-  .npc-entries .npc-thumb{width:42px;height:42px;flex-basis:42px}
+  .npc-entries .npc-thumb{width:56px;height:56px;flex-basis:56px}
+}
+
+
+.npc-expanded{padding-block:4px 8px}
+.npc-expanded.has-preview{display:grid;grid-template-columns:168px minmax(0,1fr);gap:16px;padding:4px 13px 12px}
+.npc-expanded.has-preview .npc-motion-list{padding:0}
+.npc-preview{margin:0;width:168px}
+.npc-entries .npc-thumb.npc-thumb-large{width:168px;height:168px}
+.npc-entries .npc-thumb-large img{padding:7px}
+.npc-preview figcaption{color:var(--sub);font-size:.78rem;margin:6px 0 0}
+@media(max-width:710px){
+  .npc-expanded.has-preview{grid-template-columns:minmax(0,1fr);gap:9px;padding-inline:9px}
+  .npc-preview{width:144px;justify-self:start}
+  .npc-entries .npc-thumb.npc-thumb-large{width:144px;height:144px}
 }
 
 </style>
@@ -515,8 +529,8 @@ document.addEventListener("catalog:show",e=>{if(e.detail==="consumables"&&!ready
       if(available.has(key))availability.add(new Option(text,key));
     }
   }
-  function thumbnail(graphic,eager){
-    const cell=element("span","","npc-thumb");
+  function thumbnail(graphic,eager,large=false){
+    const cell=element("span","",large?"npc-thumb npc-thumb-large":"npc-thumb");
     const source=data.thumbnails[graphic];
     if(!source){
       cell.append(element("span","외형 미확인"));
@@ -543,19 +557,26 @@ document.addEventListener("catalog:show",e=>{if(e.detail==="consumables"&&!ready
   function details(node,graphic,bowAction){
     const group=data.gfx[graphic];
     const panel=element("div","","npc-motion-list");
+    const expanded=element("div","","npc-expanded");
+    const thumb=data.thumbnails[graphic];
+    if(thumb){
+      const picture=element("figure","","npc-preview");
+      picture.setAttribute("aria-label","외형 미리보기");
+      picture.append(thumbnail(graphic,true,true),element("figcaption",thumb[2]));
+      expanded.classList.add("has-preview");
+      expanded.append(picture);
+    }
+    expanded.append(panel);
+    node.append(expanded);
     if(bowAction)panel.append(element("span","NPC 원거리 동작 지정 #"+bowAction,"npc-note"));
     if(!group){
       panel.append(element("p","이 외형에 대응하는 모션을 자료에서 확인하지 못했습니다.","npc-note"));
-      node.append(panel);
       return;
     }
     const [status,notes,motions]=group;
     panel.append(element("p",data.availability[status],"npc-note"));
     for(const note of notes)panel.append(element("span",note,"npc-note"));
-    if(!motions.length){
-      node.append(panel);
-      return;
-    }
+    if(!motions.length)return;
     const table=element("table");
     table.setAttribute("aria-label","GFX "+graphic+" 모션");
     const header=table.createTHead().insertRow();
@@ -571,7 +592,6 @@ document.addEventListener("catalog:show",e=>{if(e.detail==="consumables"&&!ready
       for(const value of [action,caption,client||"미확인",server||"미기재"])row.append(element("td",value));
     }
     panel.append(table);
-    node.append(panel);
   }
   function render(){
     readData();
