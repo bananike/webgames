@@ -476,6 +476,10 @@ search();
   }
   const candidates=rows.filter(r=>membership.has(r.item_id));
   const reviewSearch=candidates.map(r=>normalize([r.ko,r.name,r.slot,r.detail,r.item_id].join(" ")));
+  const iconPreviews=new Map([
+    [208,{icon:325,ground:2981,path:"icons/325.png"}],
+    [219,{icon:9,ground:58,path:"icons/9.png"}]
+  ]);
   let reviewReady=false;
   function drawCandidate(r,group){
     const row=text("li","","bag-review-row");
@@ -483,7 +487,8 @@ search();
     row.dataset.kind=group.name;
     const frame=text("span","","bag-review-icon");
     const image=document.createElement("img");
-    image.src=r.image;
+    const preview=iconPreviews.get(r.item_id);
+    image.src=preview?.path ?? r.image;
     image.loading="lazy";
     image.width=42;
     image.height=42;
@@ -494,6 +499,13 @@ search();
     label.href="#equipment";
     label.addEventListener("click",e=>{e.preventDefault();window.catalogOpenItem("equipment",r.item_id);});
     info.append(label);
+    if(preview){
+      const note=text("small",
+        "변경 예정 · 가방 아이콘 "+r.icon_id+" → "+preview.icon+" · 변경 후보 바닥 GFX "+preview.ground,
+        "secondary equip-effect");
+      note.dataset.role="bag-icon-preview";
+      info.append(note);
+    }
     addEquipmentInfo(info,r);
     const meta=text("div","","bag-review-meta");
     const odds=text("span",group.chance,"bag-review-odds");
