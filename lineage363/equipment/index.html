@@ -515,7 +515,7 @@ document.addEventListener("catalog:show",e=>{if(e.detail==="consumables"&&!ready
       if(available.has(key))availability.add(new Option(text,key));
     }
   }
-  function thumbnail(graphic){
+  function thumbnail(graphic,eager){
     const cell=element("span","","npc-thumb");
     const source=data.thumbnails[graphic];
     if(!source){
@@ -527,7 +527,8 @@ document.addEventListener("catalog:show",e=>{if(e.detail==="consumables"&&!ready
     img.width=width;
     img.height=height;
     img.alt="";
-    img.loading="lazy";
+    img.loading=eager?"eager":"lazy";
+    if(eager)img.fetchPriority="high";
     img.decoding="async";
     img.src="npc-thumbnails/"+graphic+".png";
     cell.title=description;
@@ -597,7 +598,7 @@ document.addEventListener("catalog:show",e=>{if(e.detail==="consumables"&&!ready
       const identity=id===null?extra:"NPC ID "+id;
       const alias=[internal!==name?internal:"",key!==name?key:""].filter(Boolean).join(" · ");
       label.append(element("strong",name,"npc-title"),element("span",[data.kinds[type],identity,"GFX "+graphic,data.availability[groupStatus],alias].filter(Boolean).join(" · "),"npc-meta"));
-      summary.append(thumbnail(graphic),label);
+      summary.append(thumbnail(graphic,count<=6),label);
       node.append(summary);
       node.addEventListener("toggle",()=>{if(node.open&&!node.querySelector(".npc-motion-list"))details(node,graphic,id===null?0:extra);});
       li.append(node);
