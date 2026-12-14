@@ -189,6 +189,21 @@ a.buyback-label{color:var(--gold)}
 <style>
 .catalog-nav{overflow-x:auto;scrollbar-width:thin}
 #pets{scroll-margin-top:58px;word-break:keep-all;line-height:1.6}
+
+.pet-switch{display:flex;gap:8px;margin:14px 0}
+.pet-switch button[aria-pressed=true]{background:var(--dim-gold);border-color:var(--gold);color:var(--gold)}
+.native-intro{font-size:14px;color:var(--sub);margin:0 0 16px}
+.native-card{min-width:0;border-radius:12px;background:var(--panel);border:1px solid var(--border);padding:16px}
+.native-card h3{font-size:17px}
+.native-card dl{margin:12px 0 0;border-top:1px solid var(--border);padding-top:10px}
+.native-card dt,.native-card small{font-size:12px;color:var(--sub);font-weight:400}
+.native-card dd{margin:5px 0 0;min-height:1.5em}
+.native-spell{display:flex;gap:4px 10px;justify-content:space-between;align-items:baseline;flex-wrap:wrap;color:var(--gold)}
+.native-spell+.native-spell{margin-top:6px}
+.native-spell span{font-size:13px;color:var(--mint)}
+.native-image{overflow:auto;text-align:center}
+.native-image img{max-width:none}
+#pets [hidden]{display:none!important}
 #pets h2,#pets h3{margin:0;letter-spacing:-.035em}
 .pt-head,.pt-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
 .pt-head p,.pt-note,#pets article>p,.pt-tools output{color:var(--sub)}
@@ -343,7 +358,29 @@ a.buyback-label{color:var(--gold)}
 </section>
 
 <section id="pets" hidden aria-labelledby="petTitle">
-<div class="pt-head"><div><h2 id="petTitle">진화펫 50레벨 기술</h2><p>전투 중 조건을 충족하면 자동으로 발동합니다. MP와 아이템은 소모하지 않습니다.</p></div><button type="button" id="pt-motion">정지 화면 보기</button></div>
+<h2 id="petTitle">진화펫 기술</h2>
+<div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-native">기본 기술</button><button type="button" aria-pressed="false" aria-controls="pt-fifty">50레벨 기술</button></div>
+<div id="pt-native">
+<p class="native-intro">진화펫이 전투 중에 사용하는 기본 기술입니다. 거리는 펫이 기술 사용을 시도하는 범위입니다.</p>
+<div class="pt-tools"><input id="native-find" type="search" placeholder="펫 이름 또는 기본 기술명" aria-label="펫 이름 또는 기본 기술명 검색"><output aria-live="polite">17종</output></div>
+<div class="pt-grid"><div class="native-card"><h3>하이 비글</h3><dl><dt>기본 기술</dt><dd><div class="native-spell" data-spell="16"><strong>스탈락</strong><span>MP 6 · 6칸 이내</span></div></dd></dl></div>
+<div class="native-card"><h3>하이 세인트버나드</h3><dl><dt>기본 기술</dt><dd><div class="native-spell" data-spell="7"><strong>윈드 커터</strong><span>MP 4 · 6칸 이내</span></div></dd></dl></div>
+<div class="native-card"><h3>하이 폭스</h3><dl><dt>기본 기술</dt><dd><div class="native-spell" data-spell="15"><strong>파이어 애로우</strong><span>MP 6 · 6칸 이내</span></div></dd></dl></div>
+<div class="native-card"><h3>하이 래빗</h3><dl><dt>기본 기술</dt><dd><div class="native-spell" data-spell="38"><strong>콘 오브 콜드</strong><span>MP 18 · 6칸 이내</span></div></dd></dl></div>
+<div class="native-card"><h3>하이 캣</h3><dl><dt>기본 기술</dt><dd><div class="native-spell" data-spell="10"><strong>칠 터치</strong><span>MP 8 · 3칸 이내</span></div></dd></dl></div>
+<div class="native-card"><h3>하이 라쿤</h3><dl><dt>기본 기술</dt><dd><div class="native-spell" data-spell="29"><strong>슬로우</strong><span>MP 20 · 2칸 이내</span></div><div class="native-spell" data-spell="56"><strong>디지즈</strong><span>MP 10 · 2칸 이내</span></div></dd></dl></div>
+<div class="native-card"><h3>배틀 타이거</h3><dl><dt>기본 기술</dt><dd><div class="native-spell" data-spell="10076"><strong>단일 공격 <small>명칭 미등록</small></strong><span>MP 10 · 5칸 이내</span></div></dd></dl></div>
+<div class="native-card"><h3>진돗개</h3><dl><dt>기본 기술</dt><dd><div class="native-spell" data-spell="10077"><strong>단일 공격 <small>명칭 미등록</small></strong><span>MP 10 · 6칸 이내</span></div></dd></dl></div>
+<div class="native-card"><h3>골드 드래곤</h3><dl><dt>기본 기술</dt><dd><div class="native-spell" data-spell="20004"><strong>파이어 볼</strong><span>MP 5 · 8칸 이내</span></div><div class="native-spell" data-spell="20005"><strong>파이어 브레스</strong><span>MP 10 · 2칸 이내</span></div></dd></dl></div>
+<div class="native-card"><h3>하이 울프</h3><dl><dt>기본 기술</dt><dd></dd></dl></div>
+<div class="native-card"><h3>하이 세퍼드</h3><dl><dt>기본 기술</dt><dd></dd></dl></div>
+<div class="native-card"><h3>하이 도베르만</h3><dl><dt>기본 기술</dt><dd></dd></dl></div>
+<div class="native-card"><h3>하이 허스키</h3><dl><dt>기본 기술</dt><dd></dd></dl></div>
+<div class="native-card"><h3>하이 베어</h3><dl><dt>기본 기술</dt><dd></dd></dl></div>
+<div class="native-card"><h3>하이 콜리</h3><dl><dt>기본 기술</dt><dd></dd></dl></div>
+<div class="native-card"><h3>불꽃의 캥거루</h3><dl><dt>기본 기술</dt><dd></dd></dl></div>
+<div class="native-card"><h3>공포의 판다곰</h3><dl><dt>기본 기술</dt><dd></dd></dl></div></div><p id="native-empty" hidden>일치하는 펫이 없습니다.</p></div>
+<div id="pt-fifty" hidden><div class="pt-head"><div><h2>진화펫 50레벨 기술</h2><p>전투 중 조건을 충족하면 자동으로 발동합니다. MP와 아이템은 소모하지 않습니다.</p></div><button type="button" id="pt-motion">정지 화면 보기</button></div>
 <div class="pt-rules"><p><b>재사용 시간</b> 각 기술에 적힌 시간 외에 같은 주인의 펫끼리 6초를 공유합니다.</p>
 <p><b>피해량</b> 감면 전 기준입니다. 보스에게는 절반이 적용되며 마법 피해는 마법 저항에 따라 한 번 더 절반으로 줄어들 수 있습니다.</p>
 <p><b>로열 블레싱</b> 버프가 적용된 단일 공격 기술은 적중 지점 주변 3칸에 30% 추가 피해를 줍니다. 광역 기술에는 중복 적용되지 않습니다.</p></div>
@@ -366,16 +403,31 @@ a.buyback-label{color:var(--gold)}
 <article data-kind="광역" data-alias="판다 대나무 내려찍기"><div role="img" aria-label="대나무관통 타격 연출" style="background-position:-0px -384px"></div><div><h3>공포의 판다곰</h3><b>대나무관통</b><p><strong>물리 56 + 28 · 광역</strong><br>재사용 28초</p></div><p>2칸까지 56. 대상 바로 뒤로 이어지는 한 칸의 교전 중인 적에게 28.</p></article>
 <article data-kind="광역" data-alias="드래곤 황금 브레스"><div role="img" aria-label="황금숨결 타격 연출" style="background-position:-140px -384px"></div><div><h3>골드 드래곤</h3><b>황금숨결</b><p><strong>마법 66 + 34 · 광역</strong><br>재사용 30초</p></div><p>포착 4초 후 4칸까지 66. 전방 부채꼴의 교전 중인 적 최대 세 마리에게 각각 34.</p></article></div>
 <p id="pt-empty" hidden>일치하는 펫이 없습니다. 검색어를 지우거나 전체를 선택해 보세요.</p>
-<p class="pt-note">광역 기술은 광역 필터에서 볼 수 있습니다. 둔화와 반격 약화는 보스에게 적용되지 않습니다. 주인은 전용 타격 연출을, 주변 플레이어는 기존 연출을 봅니다. GIF는 한 번의 연출을 반복하며 실제 공격 간격과 다릅니다. 기술명은 도감용입니다.</p>
+<p class="pt-note">광역 기술은 광역 필터에서 볼 수 있습니다. 둔화와 반격 약화는 보스에게 적용되지 않습니다. GIF는 이전 버전의 연출입니다. 기술명은 도감용입니다.</p>
+</div>
 </section>
 </main>
 <script>
 (()=>{
-const panel=document.querySelector('#pets'), motion=panel.querySelector('#pt-motion'),search=panel.querySelector('input'),buttons=[...panel.querySelectorAll('.pt-tools button')],rows=[...panel.querySelectorAll('article')];
+const root=document.querySelector('#pets'), native=root.querySelector('#pt-native'), find=native.querySelector('input'), choices=root.querySelectorAll('.pet-switch button');
+choices.forEach(btn=>btn.onclick=()=>choices.forEach(opt=>{
+ const active=opt===btn;
+ opt.setAttribute('aria-pressed',String(active));
+ document.getElementById(opt.getAttribute('aria-controls')).hidden=!active;
+}));
+find.oninput=()=>{
+ let n=0;
+ for(const card of native.querySelectorAll('.native-card')){
+ card.hidden=!trim(card.textContent).includes(trim(find.value));if(!card.hidden)n++;
+ }
+ native.querySelector('output').textContent=n+'종';
+ native.querySelector('#native-empty').hidden=n!==0;
+};
+const panel=root.querySelector('#pt-fifty'), motion=panel.querySelector('#pt-motion'),search=panel.querySelector('input'),buttons=[...panel.querySelectorAll('.pt-tools button')],rows=[...panel.querySelectorAll('article')];
 let kind='전체';
-function still(on){panel.classList.toggle('still',on);motion.textContent=on?'GIF 재생':'정지 화면 보기'}
+function still(on){root.classList.toggle('still',on);motion.textContent=on?'GIF 재생':'정지 화면 보기'}
 still(matchMedia('(prefers-reduced-motion: reduce)').matches);
-motion.onclick=()=>still(!panel.classList.contains('still'));
+motion.onclick=()=>still(!root.classList.contains('still'));
 const trim=s=>s.replace(/\s/g,'').toLowerCase();
 function filter(){
  let count=0;
