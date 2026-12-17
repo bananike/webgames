@@ -233,8 +233,8 @@ a.buyback-label{color:var(--gold)}
 .pt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
 #pets article:not([hidden]){display:grid;grid-template-columns:132px 1fr;grid-template-rows:auto 1fr;column-gap:14px;row-gap:12px;align-items:center;padding:14px;background:var(--panel);border:1px solid var(--border);border-radius:12px}
 #pets article[hidden]{display:none}
-#pets article [role=img]{width:140px;height:128px;margin-inline:-4px;background-image:url("./pet50/skills.gif?v=orbit232000");border-radius:8px}
-#pets.still article [role=img]{background-image:url("./pet50/preview.png?v=orbit232000")}
+
+
 #pets article h3{font-size:18px;line-height:1.3}
 #pets article b{display:block;color:var(--gold);font-size:16px;margin:4px 0 9px}
 #pets article p{font-size:14px}
@@ -692,7 +692,7 @@ a.buyback-label{color:var(--gold)}
 <!-- dolls:end -->
 <section id="pets" hidden aria-labelledby="petTitle">
 <h2 id="petTitle">진화펫 기술</h2><p>원거리 기본 공격은 고양이 3칸, 비글·세인트 버나드·폭스·래빗 6칸, 골드 드래곤 8칸입니다. 일반형과 진화형에 모두 적용됩니다.</p>
-<div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-native">기본 기술</button><button type="button" aria-pressed="false" aria-controls="pt-fifty" hidden>이전 기술</button><button type="button" aria-controls="pt-trial" aria-pressed="false">50레벨 기술</button></div>
+<div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-native">기본 기술</button><button type="button" aria-controls="pt-trial" aria-pressed="false">50레벨 기술</button></div>
 <div id="pt-trial" hidden>
 <div class="pt-head"><h2>진화펫 50레벨 기술</h2><button id="trial-motion" type="button">정지 화면 보기</button></div>
 <div class="pt-rules"><p><b>본섭 적용</b> 전투 중 조건을 충족하면 자동으로 발동합니다. 아래 움짤은 효과를 비교하기 위한 예시입니다.</p>
@@ -703,19 +703,19 @@ a.buyback-label{color:var(--gold)}
 <div class="trial-card" data-kind="반사"><header><h3>하이 세퍼드</h3><span>반사</span></header><img loading="lazy" width="264" height="160" src="pet50-v3/shepherd.gif" alt="하이 세퍼드 가시 갑옷 타격 미리보기"><h4>가시 갑옷</h4><div class="trial-stats"><strong>물리·마법 40% 반사</strong><span>재사용 24초</span></div><p>적이 3칸 안에 오면 6초간 몸에 가시를 두릅니다. 10칸 안에서 자신을 공격한 몬스터에게 받은 피해의 40%를 돌려줍니다.</p></div>
 <div class="trial-card" data-kind="단일"><header><h3>하이 도베르만</h3><span>단일</span></header><img loading="lazy" width="264" height="160" src="pet50-v3/doberman.gif" alt="하이 도베르만 이중 송곳니 타격 미리보기"><h4>이중 송곳니</h4><div class="trial-stats"><strong>물리 21 × 2</strong><span>재사용 16초</span></div><p>바로 옆의 적을 두 번 뭅니다. 첫 타격에 적이 쓰러지면 공격을 마칩니다.</p></div>
 <div class="trial-card" data-kind="단일"><header><h3>하이 허스키</h3><span>단일</span></header><img loading="lazy" width="264" height="160" src="pet50-v3/husky.gif" alt="하이 허스키 서리 연타 타격 미리보기"><h4>서리 연타</h4><div class="trial-stats"><strong>마법 22 × 2</strong><span>재사용 20초</span></div><p>바로 옆의 적을 두 번 공격하고 3초 동안 이동 속도를 25% 낮춥니다.</p></div>
-<div class="trial-card" data-kind="광역"><header><h3>하이 베어</h3><span>광역</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>그레이터 미노타우르스의 어스퀘이크</p><details><summary>이전 시안 보기 · 현재 효과와 다름</summary><img loading="lazy" width="264" height="160" src="pet50-v2/bear.gif" alt="하이 베어 대지 진동 이전 시안"></details><h4>대지 진동</h4><div class="trial-stats"><strong>물리 65 · 주변 32</strong><span>재사용 30초</span></div><p>펫이 땅을 내려칩니다. 주 대상과 펫 주변 2칸 안의 적이 피해를 받습니다.</p></div>
+<div class="trial-card" data-kind="광역"><header><h3>하이 베어</h3><span>광역</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>그레이터 미노타우르스의 어스퀘이크</p><h4>대지 진동</h4><div class="trial-stats"><strong>물리 65 · 주변 32</strong><span>재사용 30초</span></div><p>펫이 땅을 내려칩니다. 주 대상과 펫 주변 2칸 안의 적이 피해를 받습니다.</p></div>
 <div class="trial-card" data-kind="광역"><header><h3>하이 콜리</h3><span>광역</span></header><img loading="lazy" width="264" height="160" src="pet50-v3/collie.gif" alt="하이 콜리 약화의 울음 타격 미리보기"><h4>약화의 울음</h4><div class="trial-stats"><strong>마법 30</strong><span>재사용 24초</span></div><p>펫 주변 2칸 안의 적을 공격합니다. 4초 안에 해당 적이 주인이나 펫에게 가하는 다음 피해를 한 번만 20% 줄입니다.</p></div>
-<div class="trial-card" data-kind="단일"><header><h3>하이 비글</h3><span>단일</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>이럽션</p><details><summary>이전 시안 보기 · 현재 효과와 다름</summary><img loading="lazy" width="264" height="160" src="pet50-v2/beagle.gif" alt="하이 비글 이럽션 이전 시안"></details><h4>이럽션</h4><div class="trial-stats"><strong>마법 55 / 70</strong><span>재사용 24초</span></div><p>적의 발밑에서 이럽션이 터집니다. 3칸 이내에서는 55, 4~5칸에서는 70의 피해를 줍니다.</p></div>
-<div class="trial-card" data-kind="단일"><header><h3>하이 세인트버나드</h3><span>단일</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>윈드 커터</p><details><summary>이전 시안 보기 · 현재 효과와 다름</summary><img loading="lazy" width="264" height="160" src="pet50-v2/bernard.gif" alt="하이 세인트버나드 윈드 커터 이전 시안"></details><h4>윈드 커터</h4><div class="trial-stats"><strong>마법 45 / 65</strong><span>재사용 20초</span></div><p>6칸 안의 적에게 바람의 칼날을 날립니다. 주인의 체력이 절반 이하라면 피해가 65로 오릅니다.</p></div>
-<div class="trial-card" data-kind="광역"><header><h3>하이 폭스</h3><span>광역</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>파이어볼 → 파이어스톰 1회</p><details><summary>이전 시안 보기 · 현재 효과와 다름</summary><img loading="lazy" width="264" height="160" src="pet50-v2/fox.gif" alt="하이 폭스 파이어볼 이전 시안"></details><h4>파이어볼</h4><div class="trial-stats"><strong>마법 54 · 주변 27</strong><span>재사용 24초</span></div><p>6칸 안의 적에게 불덩이를 날립니다. 적중 지점에서 파이어스톰이 한 번 터져 주변 2칸까지 피해를 줍니다.</p></div>
+<div class="trial-card" data-kind="단일"><header><h3>하이 비글</h3><span>단일</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>이럽션</p><h4>이럽션</h4><div class="trial-stats"><strong>마법 55 / 70</strong><span>재사용 24초</span></div><p>적의 발밑에서 이럽션이 터집니다. 3칸 이내에서는 55, 4~5칸에서는 70의 피해를 줍니다.</p></div>
+<div class="trial-card" data-kind="단일"><header><h3>하이 세인트버나드</h3><span>단일</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>윈드 커터</p><h4>윈드 커터</h4><div class="trial-stats"><strong>마법 45 / 65</strong><span>재사용 20초</span></div><p>6칸 안의 적에게 바람의 칼날을 날립니다. 주인의 체력이 절반 이하라면 피해가 65로 오릅니다.</p></div>
+<div class="trial-card" data-kind="광역"><header><h3>하이 폭스</h3><span>광역</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>파이어볼 → 파이어스톰 1회</p><h4>파이어볼</h4><div class="trial-stats"><strong>마법 54 · 주변 27</strong><span>재사용 24초</span></div><p>6칸 안의 적에게 불덩이를 날립니다. 적중 지점에서 파이어스톰이 한 번 터져 주변 2칸까지 피해를 줍니다.</p></div>
 <div class="trial-card" data-kind="광역"><header><h3>하이 래빗</h3><span>광역</span></header><img loading="lazy" width="264" height="160" src="pet50-snow/rabbit.gif" alt="하이 래빗 미니 블리자드 · 위에서 비스듬히 몰아치는 눈보라"><h4>블리자드</h4><div class="trial-stats"><strong>마법 48 / 78 · 주변 24</strong><span>재사용 24초</span></div><p>5칸 안의 적을 중심으로 1칸에 눈보라가 몰아칩니다. 주 대상의 체력이 35% 이하면 주 피해가 78로 오릅니다. <small>하이 래빗 전용 눈보라 효과가 대상 위치에 한 번 나타납니다.</small></p></div>
-<div class="trial-card" data-kind="광역"><header><h3>하이 캣</h3><span>광역</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>칠 터치</p><details><summary>이전 시안 보기 · 현재 효과와 다름</summary><img loading="lazy" width="264" height="160" src="pet50-v2/cat.gif" alt="하이 캣 칠 터치 이전 시안"></details><h4>칠 터치</h4><div class="trial-stats"><strong>마법 60 · 주변 30</strong><span>재사용 22초</span></div><p>4칸 안의 적을 칠 터치로 공격하고, 대상 주변 1칸의 적까지 공격합니다.</p></div>
+<div class="trial-card" data-kind="광역"><header><h3>하이 캣</h3><span>광역</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>칠 터치</p><h4>칠 터치</h4><div class="trial-stats"><strong>마법 60 · 주변 30</strong><span>재사용 22초</span></div><p>4칸 안의 적을 칠 터치로 공격하고, 대상 주변 1칸의 적까지 공격합니다.</p></div>
 <div class="trial-card" data-kind="단일"><header><h3>하이 라쿤</h3><span>단일</span></header><img loading="lazy" width="264" height="160" src="pet50-v3/raccoon.gif" alt="하이 라쿤 석화 타격 미리보기"><h4>석화</h4><div class="trial-stats"><strong>마법 50 · 석화 2초</strong><span>재사용 28초</span></div><p>3칸 안의 적에게 피해를 주고 돌로 굳혀 이동과 공격을 막습니다. 이미 마비된 적의 지속시간은 늘리지 않습니다.</p></div>
-<div class="trial-card" data-kind="단일"><header><h3>배틀 타이거</h3><span>단일</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>배틀 타이거 기본 마법</p><details><summary>이전 시안 보기 · 현재 효과와 다름</summary><img loading="lazy" width="264" height="160" src="pet50-v2/tiger.gif" alt="배틀 타이거 배틀 타이거 기본 마법 이전 시안"></details><h4>배틀 타이거 기본 마법</h4><div class="trial-stats"><strong>마법 60 / 75</strong><span>재사용 24초</span></div><p>기본 마법의 연출로 최대 4칸까지 공격합니다. 1~2칸에서 60, 3~4칸에서 75의 피해를 줍니다.</p></div>
-<div class="trial-card" data-kind="단일"><header><h3>진돗개</h3><span>단일</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>진돗개 기본 마법</p><details><summary>이전 시안 보기 · 현재 효과와 다름</summary><img loading="lazy" width="264" height="160" src="pet50-v2/jindo.gif" alt="진돗개 진돗개 기본 마법 이전 시안"></details><h4>진돗개 기본 마법</h4><div class="trial-stats"><strong>마법 58</strong><span>재사용 28초</span></div><p>기본 마법의 연출을 사용해 4칸 안의 적 한 마리를 공격합니다.</p></div>
+<div class="trial-card" data-kind="단일"><header><h3>배틀 타이거</h3><span>단일</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>배틀 타이거 기본 마법</p><h4>배틀 타이거 기본 마법</h4><div class="trial-stats"><strong>마법 60 / 75</strong><span>재사용 24초</span></div><p>기본 마법의 연출로 최대 4칸까지 공격합니다. 1~2칸에서 60, 3~4칸에서 75의 피해를 줍니다.</p></div>
+<div class="trial-card" data-kind="단일"><header><h3>진돗개</h3><span>단일</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>진돗개 기본 마법</p><h4>진돗개 기본 마법</h4><div class="trial-stats"><strong>마법 58</strong><span>재사용 28초</span></div><p>기본 마법의 연출을 사용해 4칸 안의 적 한 마리를 공격합니다.</p></div>
 <div class="trial-card" data-kind="광역"><header><h3>불꽃의 캥거루</h3><span>광역</span></header><img loading="lazy" width="264" height="160" src="pet50-v3/kangaroo.gif" alt="불꽃의 캥거루 폭발 펀치 타격 미리보기"><h4>폭발 펀치</h4><div class="trial-stats"><strong>물리 60 · 주변 36</strong><span>재사용 30초</span></div><p>2칸 안의 적에게 주먹을 날립니다. 맞은 적을 중심으로 폭발해 주변 2칸까지 피해를 줍니다.</p></div>
-<div class="trial-card" data-kind="광역"><header><h3>공포의 판다곰</h3><span>광역</span></header><p class="native-notice"><b>전용 효과</b><br>판다 전용 베기 효과가 펫 위치에 한 번 나타납니다.</p><details><summary>이전 시안 보기 · 현재 효과와 다름</summary><img loading="lazy" width="264" height="160" src="pet50-v2/panda.gif" alt="공포의 판다곰 클리빙 어택 이전 시안"></details><h4>클리빙 어택</h4><div class="trial-stats"><strong>물리 56 · 주변 28</strong><span>재사용 28초</span></div><p>기사처럼 앞쪽을 넓게 베어 바로 옆의 주 대상과 전방·좌우의 적을 공격합니다. 뒤쪽의 적은 맞지 않습니다.</p></div>
-<div class="trial-card" data-kind="광역"><header><h3>골드 드래곤</h3><span>광역</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>파이어볼 → 파이어스톰 1회</p><details><summary>이전 시안 보기 · 현재 효과와 다름</summary><img loading="lazy" width="264" height="160" src="pet50-v2/dragon.gif" alt="골드 드래곤 황금 파이어볼 이전 시안"></details><h4>황금 파이어볼</h4><div class="trial-stats"><strong>마법 66 · 주변 34</strong><span>재사용 30초</span></div><p>6칸 안의 적에게 파이어볼을 발사합니다. 적중 지점에서 파이어스톰이 한 번 터져 주변 2칸까지 피해를 줍니다.</p></div>
+<div class="trial-card" data-kind="광역"><header><h3>공포의 판다곰</h3><span>광역</span></header><p class="native-notice"><b>전용 효과</b><br>판다 전용 베기 효과가 펫 위치에 한 번 나타납니다.</p><h4>클리빙 어택</h4><div class="trial-stats"><strong>물리 56 · 주변 28</strong><span>재사용 28초</span></div><p>기사처럼 앞쪽을 넓게 베어 바로 옆의 주 대상과 전방·좌우의 적을 공격합니다. 뒤쪽의 적은 맞지 않습니다.</p></div>
+<div class="trial-card" data-kind="광역"><header><h3>골드 드래곤</h3><span>광역</span></header><p class="native-notice"><b>게임 내 기존 효과</b><br>파이어볼 → 파이어스톰 1회</p><h4>황금 파이어볼</h4><div class="trial-stats"><strong>마법 66 · 주변 34</strong><span>재사용 30초</span></div><p>6칸 안의 적에게 파이어볼을 발사합니다. 적중 지점에서 파이어스톰이 한 번 터져 주변 2칸까지 피해를 줍니다.</p></div>
 </div><p id="trial-none" hidden>일치하는 기술이 없습니다.</p></div>
 <div id="pt-native">
 <p class="native-intro">진화펫이 전투 중에 사용하는 기본 기술입니다. 거리는 펫이 기술 사용을 시도하는 범위입니다.</p>
@@ -737,31 +737,6 @@ a.buyback-label{color:var(--gold)}
 <div class="native-card"><h3>하이 콜리</h3><dl><dt>기본 기술</dt><dd></dd></dl></div>
 <div class="native-card"><h3>불꽃의 캥거루</h3><dl><dt>기본 기술</dt><dd></dd></dl></div>
 <div class="native-card"><h3>공포의 판다곰</h3><dl><dt>기본 기술</dt><dd></dd></dl></div></div><p id="native-empty" hidden>일치하는 펫이 없습니다.</p></div>
-<div id="pt-fifty" hidden><div class="pt-head"><div><h2>진화펫 50레벨 기술</h2><p>전투 중 조건을 충족하면 자동으로 발동합니다. MP와 아이템은 소모하지 않습니다.</p></div><button type="button" id="pt-motion">정지 화면 보기</button></div>
-<div class="pt-rules"><p><b>재사용 시간</b> 각 기술에 적힌 시간 외에 같은 주인의 펫끼리 6초를 공유합니다.</p>
-<p><b>피해량</b> 감면 전 기준입니다. 보스에게는 절반이 적용되며 마법 피해는 마법 저항에 따라 한 번 더 절반으로 줄어들 수 있습니다.</p>
-<p><b>로열 블레싱</b> 버프가 적용된 단일 공격 기술은 적중 지점 주변 3칸에 30% 추가 피해를 줍니다. 광역 기술에는 중복 적용되지 않습니다.</p></div>
-<div class="pt-tools"><input type="search" id="pt-search" placeholder="펫 이름 또는 기술명" aria-label="펫 이름 또는 기술명 검색"><div role="group" aria-label="기술 분류"><button type="button" aria-pressed="true">전체</button><button type="button" aria-pressed="false">물리</button><button type="button" aria-pressed="false">마법</button><button type="button" aria-pressed="false">광역</button></div><output aria-live="polite">17종</output></div>
-<div class="pt-grid"><article data-kind="물리" data-alias="늑대 기습 물기"><div role="img" aria-label="달빛송곳니 타격 연출" style="background-position:-0px -0px"></div><div><h3>하이 울프</h3><b>달빛송곳니</b><p><strong>물리 45 / 60</strong><br>재사용 22초</p></div><p>대상 포착 후 3초 이내, 2칸까지 45. 적 체력이 80%를 넘으면 60.</p></article>
-<article data-kind="물리" data-alias="셰퍼드 추격 물기"><div role="img" aria-label="추격돌진 타격 연출" style="background-position:-140px -0px"></div><div><h3>하이 세퍼드</h3><b>추격돌진</b><p><strong>물리 54 / 72</strong><br>재사용 24초</p></div><p>근접 54. 적의 이동을 감지한 뒤 1초 동안 72.</p></article>
-<article data-kind="물리" data-alias="도베르만 이중 교차 베기"><div role="img" aria-label="교차물기 타격 연출" style="background-position:-280px -0px"></div><div><h3>하이 도베르만</h3><b>교차물기</b><p><strong>물리 16 + 26</strong><br>재사용 16초</p></div><p>바로 옆 적에게 16, 이어서 26. 첫 타 뒤 사거리를 벗어나면 두 번째 타격이 빗나갑니다.</p></article>
-<article data-kind="마법" data-alias="허스키 설원 할퀴기"><div role="img" aria-label="빙결송곳 타격 연출" style="background-position:-420px -0px"></div><div><h3>하이 허스키</h3><b>빙결송곳</b><p><strong>마법 22 × 2</strong><br>재사용 20초</p></div><p>근접 22씩 두 번. 일반 적의 이동 속도를 3초 동안 25% 늦춥니다.</p></article>
-<article data-kind="물리" data-alias="곰 곰발 강타"><div role="img" aria-label="지축강타 타격 연출" style="background-position:-560px -0px"></div><div><h3>하이 베어</h3><b>지축강타</b><p><strong>물리 65</strong><br>재사용 30초</p></div><p>근접 65. 4초 안에 그 적이 주인이나 주인의 펫에게 가하는 첫 피해를 30% 줄입니다.</p></article>
-<article data-kind="광역" data-alias="콜리 목동의 포효"><div role="img" aria-label="위압의포효 타격 연출" style="background-position:-0px -128px"></div><div><h3>하이 콜리</h3><b>위압의포효</b><p><strong>마법 30 · 광역</strong><br>재사용 24초</p></div><p>주변 2칸 교전 중인 적에게 각각 30. 각 적의 다음 반격을 4초 안에 한 번 20% 줄입니다.</p></article>
-<article data-kind="마법" data-alias="비글 추적 사냥"><div role="img" aria-label="추적성 타격 연출" style="background-position:-140px -128px"></div><div><h3>하이 비글</h3><b>추적성</b><p><strong>마법 55 / 70</strong><br>재사용 24초</p></div><p>2초 동안 정지한 적에게 55. 4~5칸 거리에서는 70.</p></article>
-<article data-kind="마법" data-alias="세인트버나드 구조견의 돌진"><div role="img" aria-label="낙성 타격 연출" style="background-position:-280px -128px"></div><div><h3>하이 세인트버나드</h3><b>낙성</b><p><strong>마법 45 / 65</strong><br>재사용 20초</p></div><p>3~6칸의 적에게 45. 주인 체력이 절반 이하면 65.</p></article>
-<article data-kind="광역" data-alias="여우 화염 장판"><div role="img" aria-label="지열폭발 타격 연출" style="background-position:-420px -128px"></div><div><h3>하이 폭스</h3><b>지열폭발</b><p><strong>마법 12 + 18 + 24 · 광역</strong><br>재사용 24초</p></div><p>처음 잡은 지점 주변 1칸에 1초 간격으로 12, 18, 24.</p></article>
-<article data-kind="마법" data-alias="토끼 마무리 일격"><div role="img" aria-label="초승달 타격 연출" style="background-position:-560px -128px"></div><div><h3>하이 래빗</h3><b>초승달</b><p><strong>마법 48 / 78</strong><br>재사용 24초</p></div><p>5칸 안에서 체력 70% 이하인 적에게 48. 35% 이하면 78.</p></article>
-<article data-kind="마법" data-alias="고양이 반격 할퀴기"><div role="img" aria-label="역습 타격 연출" style="background-position:-0px -256px"></div><div><h3>하이 캣</h3><b>역습</b><p><strong>마법 36 + 24</strong><br>재사용 22초</p></div><p>자신을 공격 대상으로 삼은 인접 적에게 36과 24로 반격합니다.</p></article>
-<article data-kind="광역" data-alias="너구리 꼬리 후려치기"><div role="img" aria-label="꼬리회오리 타격 연출" style="background-position:-140px -256px"></div><div><h3>하이 라쿤</h3><b>꼬리회오리</b><p><strong>마법 50 + 24 · 광역</strong><br>재사용 28초</p></div><p>3칸 안의 적에게 50. 대상 주변 2칸의 교전 중인 적 최대 두 마리에게 각각 24.</p></article>
-<article data-kind="물리" data-alias="호랑이 도약 공격"><div role="img" aria-label="도약강습 타격 연출" style="background-position:-280px -256px"></div><div><h3>배틀 타이거</h3><b>도약강습</b><p><strong>물리 60 / 75</strong><br>재사용 24초</p></div><p>길이 열린 적에게 도약합니다. 2칸에서 시작하면 60, 3칸에서 시작하면 75.</p></article>
-<article data-kind="물리" data-alias="진돗개 충견의 일격"><div role="img" aria-label="수호격 타격 연출" style="background-position:-420px -256px"></div><div><h3>진돗개</h3><b>수호격</b><p><strong>물리 58</strong><br>재사용 28초</p></div><p>2칸까지 58. 지원 범위의 주인이 4초 안에 받는 첫 몬스터 피해를 최대 12 줄입니다.</p></article>
-<article data-kind="광역" data-alias="캥거루 화염 폭발"><div role="img" aria-label="분화 타격 연출" style="background-position:-560px -256px"></div><div><h3>불꽃의 캥거루</h3><b>분화</b><p><strong>마법 60 / 36 · 광역</strong><br>재사용 30초</p></div><p>주변 교전 중인 적에게 1칸 이내 60, 2칸 36.</p></article>
-<article data-kind="광역" data-alias="판다 대나무 내려찍기"><div role="img" aria-label="대나무관통 타격 연출" style="background-position:-0px -384px"></div><div><h3>공포의 판다곰</h3><b>대나무관통</b><p><strong>물리 56 + 28 · 광역</strong><br>재사용 28초</p></div><p>2칸까지 56. 대상 바로 뒤로 이어지는 한 칸의 교전 중인 적에게 28.</p></article>
-<article data-kind="광역" data-alias="드래곤 황금 브레스"><div role="img" aria-label="황금숨결 타격 연출" style="background-position:-140px -384px"></div><div><h3>골드 드래곤</h3><b>황금숨결</b><p><strong>마법 66 + 34 · 광역</strong><br>재사용 30초</p></div><p>포착 4초 후 4칸까지 66. 전방 부채꼴의 교전 중인 적 최대 세 마리에게 각각 34.</p></article></div>
-<p id="pt-empty" hidden>일치하는 펫이 없습니다. 검색어를 지우거나 전체를 선택해 보세요.</p>
-<p class="pt-note">광역 기술은 광역 필터에서 볼 수 있습니다. 둔화와 반격 약화는 보스에게 적용되지 않습니다. GIF는 이전 버전의 연출입니다. 기술명은 도감용입니다.</p>
-</div>
 </section>
 </main>
 <script>
@@ -780,19 +755,7 @@ find.oninput=()=>{
  native.querySelector('output').textContent=n+'종';
  native.querySelector('#native-empty').hidden=n!==0;
 };
-const panel=root.querySelector('#pt-fifty'), motion=panel.querySelector('#pt-motion'),search=panel.querySelector('input'),buttons=[...panel.querySelectorAll('.pt-tools button')],rows=[...panel.querySelectorAll('article')];
-let kind='전체';
-function still(on){root.classList.toggle('still',on);motion.textContent=on?'GIF 재생':'정지 화면 보기'}
-still(matchMedia('(prefers-reduced-motion: reduce)').matches);
-motion.onclick=()=>still(!root.classList.contains('still'));
 const trim=s=>s.replace(/\s/g,'').toLowerCase();
-function filter(){
- let count=0;
- for(const row of rows){row.hidden=(kind!=='전체'&&kind!==row.dataset.kind)||!trim(row.textContent+row.dataset.alias).includes(trim(search.value));if(!row.hidden)count++}
- panel.querySelector('output').textContent=count+'종';panel.querySelector('#pt-empty').hidden=count!==0
-}
-buttons.forEach(b=>b.onclick=()=>{kind=b.textContent;buttons.forEach(other=>other.setAttribute('aria-pressed',String(other===b)));filter()});
-search.oninput=filter;
 const trial=root.querySelector('#pt-trial'), trialSearch=trial.querySelector('input'), trialBtns=trial.querySelectorAll('.pt-tools button'), pause=trial.querySelector('#trial-motion');
 function showTrial(){
  let n=0;
