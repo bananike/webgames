@@ -259,13 +259,13 @@ a.buyback-label{color:var(--gold)}
 #dolls article small{display:block;margin-top:7px;font-size:13px;color:var(--mint)}
 #dolls details{margin-top:14px;color:var(--sub)}
 #dolls summary{cursor:pointer;color:var(--mint);font-weight:700}
-#dolls .variants{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
-#dolls .variants>div{padding:14px 16px;background:var(--panel);border:1px solid var(--border);border-radius:10px}
-#dolls .variants h3{font-size:16px}
-#dolls .variants ul{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}
-#dolls .variants li{background:var(--panel-deep);border-radius:5px;color:var(--sub);padding:2px 8px;font-size:14px;font-variant-numeric:tabular-nums}
-#dolls .variants li::before{content:'#';color:var(--mint);margin-right:2px}
-#dolls .d-jump{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 16px}
+#dolls .d-jump{display:flex;gap:8px 16px;flex-wrap:wrap;margin:8px 0 16px}
+#dolls .d-next{scroll-margin-top:72px}
+#dolls .d-preview small,#dolls .d-missing small{color:var(--sub);font-variant-numeric:tabular-nums}
+#dolls .d-missing ul{display:flex;gap:8px;flex-wrap:wrap;list-style:none;padding:0}
+#dolls .d-missing li{padding:5px 10px;background:var(--panel-deep);border-radius:6px}
+#dolls .d-missing{margin-top:18px}
+#dolls .d-preview img{image-rendering:pixelated}
 #dolls .d-next{margin:32px 0 12px;border-top:1px solid var(--border);padding-top:22px}
 #dolls .d-preview{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(132px,1fr))}
 #dolls .d-preview article{flex-direction:column;gap:4px;padding:10px 2px}
@@ -409,7 +409,7 @@ a.buyback-label{color:var(--gold)}
 <!-- dolls:start -->
 <section id="dolls" hidden aria-labelledby="doll-title">
 <h2 id="doll-title">마법인형<small>본섭 9종</small></h2>
-<div class="d-jump"><a href="#dolls" onclick="document.getElementById('tested-dolls').scrollIntoView();return false">캐릭터 인형 14종 ↓</a><a href="#dolls" onclick="document.getElementById('extra-dolls').scrollIntoView();return false">추가 외형 43개 ↓</a></div>
+<div class="d-jump"><a href="#dolls" onclick="document.getElementById('tested-dolls').scrollIntoView();return false">캐릭터 인형 14종 ↓</a><a href="#dolls" onclick="document.getElementById('extra-dolls').scrollIntoView();return false">추가 외형 29개 ↓</a><a href="#dolls" onclick="document.getElementById('more-dolls').scrollIntoView();return false">번호별 외형 85개 ↓</a></div>
 <div class="d-info"><p>결정체 <b>50개</b>로 인형 한 마리를 <b>30분</b> 동안 소환합니다. 인형을 다시 사용하면 소환이 해제됩니다.</p>
 <p>소환 중에는 <b>최대 HP +30 · 최대 MP +30 · MR +10</b>과 아래 인형별 효과가 함께 적용됩니다.</p>
 <details><summary>자동 수집 범위와 조건</summary><p>1.5초마다 주인 시야 안에서 주인과 인형 양쪽으로부터 각각 20칸 이내에 있는 물품을 찾습니다. 인형이 물품까지 걸어가 주워 오면 채팅으로 알려 줍니다. 다른 사람의 물품과 가방 칸을 초과하는 물품은 줍지 않습니다. 주인이 투명해지면 수집을 멈추고 투명이 풀리면 다시 시작합니다.</p></details></div>
@@ -441,31 +441,128 @@ a.buyback-label{color:var(--gold)}
 <article><img src='dolls/doll_9414.png' alt='' width='100' height='96'><h3>기사(여)</h3></article>
 <article><img src='dolls/doll_9635.png' alt='' width='100' height='96'><h3>왕자</h3></article>
 <article><img src='dolls/doll_9638.png' alt='' width='100' height='96'><h3>공주</h3></article>
-</div><div class="d-next" id="extra-dolls" style="scroll-margin-top:72px"><h2>추가 외형 목록<small>43개</small></h2>
-<p>아직 본섭에서 소환할 수 없는 외형입니다. 이름은 임시 표기이며 능력치와 획득 방법은 미정입니다.</p>
-<p>같은 이름의 외형은 아래 번호로 구분합니다.</p></div>
-<div class="variants">
-<div><h3>가마니아 전사</h3><ul><li data-gfx='11111'>11111</li></ul></div>
-<div><h3>강남스타일</h3><ul><li data-gfx='11227'>11227</li></ul></div>
-<div><h3>거인</h3><ul><li data-gfx='8539'>8539</li><li data-gfx='8542'>8542</li><li data-gfx='8545'>8545</li><li data-gfx='8543'>8543</li><li data-gfx='8544'>8544</li><li data-gfx='8546'>8546</li></ul></div>
-<div><h3>공룡 타자</h3><ul><li data-gfx='11611'>11611</li></ul></div>
-<div><h3>공룡 투수</h3><ul><li data-gfx='11608'>11608</li></ul></div>
-<div><h3>공주</h3><ul><li data-gfx='5933'>5933</li></ul></div>
-<div><h3>나무</h3><ul><li data-gfx='7516'>7516</li></ul></div>
-<div><h3>노랑</h3><ul><li data-gfx='10266'>10266</li><li data-gfx='9684'>9684</li></ul></div>
-<div><h3>눈사람</h3><ul><li data-gfx='8751'>8751</li></ul></div>
-<div><h3>드레이크</h3><ul><li data-gfx='10256'>10256</li><li data-gfx='9679'>9679</li></ul></div>
-<div><h3>라미아</h3><ul><li data-gfx='6483'>6483</li></ul></div>
-<div><h3>리치</h3><ul><li data-gfx='7053'>7053</li></ul></div>
-<div><h3>마티체</h3><ul><li data-gfx='8745'>8745</li></ul></div>
-<div><h3>사이클롭스</h3><ul><li data-gfx='8549'>8549</li><li data-gfx='8600'>8600</li><li data-gfx='8602'>8602</li><li data-gfx='8601'>8601</li><li data-gfx='8603'>8603</li><li data-gfx='8697'>8697</li></ul></div>
-<div><h3>스파토이</h3><ul><li data-gfx='7257'>7257</li></ul></div>
-<div><h3>싸이 새</h3><ul><li data-gfx='11229'>11229</li></ul></div>
-<div><h3>싸이 챔피언</h3><ul><li data-gfx='11225'>11225</li></ul></div>
-<div><h3>씨댄서</h3><ul><li data-gfx='6477'>6477</li></ul></div>
-<div><h3>에틴</h3><ul><li data-gfx='8741'>8741</li><li data-gfx='8743'>8743</li><li data-gfx='8744'>8744</li><li data-gfx='8748'>8748</li><li data-gfx='8749'>8749</li><li data-gfx='8750'>8750</li></ul></div>
-<div><h3>인어</h3><ul><li data-gfx='8650'>8650</li><li data-gfx='8653'>8653</li><li data-gfx='8656'>8656</li><li data-gfx='8694'>8694</li><li data-gfx='8695'>8695</li><li data-gfx='8696'>8696</li></ul></div>
-<div><h3>킹오브파이터즈</h3><ul><li data-gfx='11316'>11316</li></ul></div>
+</div><div class="d-next" id="extra-dolls"><h2>추가 외형<small>29개</small></h2>
+<p>아래 그림은 클라이언트에 들어 있는 인형 외형입니다. 이름은 임시 표기이며 본섭 소환 여부와 능력치는 확인되지 않았습니다.</p></div>
+<div class="d-preview" id="named-gallery">
+<article data-gfx='11111'><img src='dolls/doll_11111.png' width='100' height='96' alt=''><h3>가마니아 전사</h3><small>#11111</small></article>
+<article data-gfx='11227'><img src='dolls/doll_11227.png' width='100' height='96' alt=''><h3>강남스타일</h3><small>#11227</small></article>
+<article data-gfx='8539'><img src='dolls/doll_8539.png' width='100' height='96' alt=''><h3>거인</h3><small>#8539</small></article>
+<article data-gfx='8542'><img src='dolls/doll_8542.png' width='100' height='96' alt=''><h3>거인</h3><small>#8542</small></article>
+<article data-gfx='8545'><img src='dolls/doll_8545.png' width='100' height='96' alt=''><h3>거인</h3><small>#8545</small></article>
+<article data-gfx='11611'><img src='dolls/doll_11611.png' width='100' height='96' alt=''><h3>공룡 타자</h3><small>#11611</small></article>
+<article data-gfx='11608'><img src='dolls/doll_11608.png' width='100' height='96' alt=''><h3>공룡 투수</h3><small>#11608</small></article>
+<article data-gfx='5933'><img src='dolls/doll_5933.png' width='100' height='96' alt=''><h3>공주</h3><small>#5933</small></article>
+<article data-gfx='7516'><img src='dolls/doll_7516.png' width='100' height='96' alt=''><h3>나무</h3><small>#7516</small></article>
+<article data-gfx='10266'><img src='dolls/doll_10266.png' width='100' height='96' alt=''><h3>노랑</h3><small>#10266</small></article>
+<article data-gfx='8751'><img src='dolls/doll_8751.png' width='100' height='96' alt=''><h3>눈사람</h3><small>#8751</small></article>
+<article data-gfx='10256'><img src='dolls/doll_10256.png' width='100' height='96' alt=''><h3>드레이크</h3><small>#10256</small></article>
+<article data-gfx='6483'><img src='dolls/doll_6483.png' width='100' height='96' alt=''><h3>라미아</h3><small>#6483</small></article>
+<article data-gfx='7053'><img src='dolls/doll_7053.png' width='100' height='96' alt=''><h3>리치</h3><small>#7053</small></article>
+<article data-gfx='8745'><img src='dolls/doll_8745.png' width='100' height='96' alt=''><h3>마티체</h3><small>#8745</small></article>
+<article data-gfx='8549'><img src='dolls/doll_8549.png' width='100' height='96' alt=''><h3>사이클롭스</h3><small>#8549</small></article>
+<article data-gfx='8600'><img src='dolls/doll_8600.png' width='100' height='96' alt=''><h3>사이클롭스</h3><small>#8600</small></article>
+<article data-gfx='8602'><img src='dolls/doll_8602.png' width='100' height='96' alt=''><h3>사이클롭스</h3><small>#8602</small></article>
+<article data-gfx='7257'><img src='dolls/doll_7257.png' width='100' height='96' alt=''><h3>스파토이</h3><small>#7257</small></article>
+<article data-gfx='11229'><img src='dolls/doll_11229.png' width='100' height='96' alt=''><h3>싸이 새</h3><small>#11229</small></article>
+<article data-gfx='11225'><img src='dolls/doll_11225.png' width='100' height='96' alt=''><h3>싸이 챔피언</h3><small>#11225</small></article>
+<article data-gfx='6477'><img src='dolls/doll_6477.png' width='100' height='96' alt=''><h3>씨댄서</h3><small>#6477</small></article>
+<article data-gfx='8741'><img src='dolls/doll_8741.png' width='100' height='96' alt=''><h3>에틴</h3><small>#8741</small></article>
+<article data-gfx='8743'><img src='dolls/doll_8743.png' width='100' height='96' alt=''><h3>에틴</h3><small>#8743</small></article>
+<article data-gfx='8744'><img src='dolls/doll_8744.png' width='100' height='96' alt=''><h3>에틴</h3><small>#8744</small></article>
+<article data-gfx='8650'><img src='dolls/doll_8650.png' width='100' height='96' alt=''><h3>인어</h3><small>#8650</small></article>
+<article data-gfx='8653'><img src='dolls/doll_8653.png' width='100' height='96' alt=''><h3>인어</h3><small>#8653</small></article>
+<article data-gfx='8656'><img src='dolls/doll_8656.png' width='100' height='96' alt=''><h3>인어</h3><small>#8656</small></article>
+<article data-gfx='11316'><img src='dolls/doll_11316.png' width='100' height='96' alt=''><h3>킹오브파이터즈</h3><small>#11316</small></article>
+</div>
+<details class="d-missing"><summary>개별 그림을 찾지 못한 외형 14개</summary><ul><li data-gfx='8543'>거인 <small>#8543</small></li><li data-gfx='8544'>거인 <small>#8544</small></li><li data-gfx='8546'>거인 <small>#8546</small></li><li data-gfx='9684'>노랑 <small>#9684</small></li><li data-gfx='9679'>드레이크 <small>#9679</small></li><li data-gfx='8601'>사이클롭스 <small>#8601</small></li><li data-gfx='8603'>사이클롭스 <small>#8603</small></li><li data-gfx='8697'>사이클롭스 <small>#8697</small></li><li data-gfx='8748'>에틴 <small>#8748</small></li><li data-gfx='8749'>에틴 <small>#8749</small></li><li data-gfx='8750'>에틴 <small>#8750</small></li><li data-gfx='8694'>인어 <small>#8694</small></li><li data-gfx='8695'>인어 <small>#8695</small></li><li data-gfx='8696'>인어 <small>#8696</small></li></ul></details>
+<div class="d-next" id="more-dolls"><h2>번호별 외형<small>85개</small></h2>
+<p>인형 목록에 등록된 외형을 번호순으로 모았습니다. 정식 이름이 확인되지 않은 인형은 외형 번호로 표시합니다. 펭귄 #10732와 #10735는 대표 그림이 같습니다.</p></div>
+<div class="d-preview" id="number-gallery">
+<article data-gfx='10717'><img src='dolls/doll_10717.png' width='100' height='96' alt=''><h3>펭귄 #10717</h3></article>
+<article data-gfx='10720'><img src='dolls/doll_10720.png' width='100' height='96' alt=''><h3>펭귄 #10720</h3></article>
+<article data-gfx='10723'><img src='dolls/doll_10723.png' width='100' height='96' alt=''><h3>펭귄 #10723</h3></article>
+<article data-gfx='10726'><img src='dolls/doll_10726.png' width='100' height='96' alt=''><h3>펭귄 #10726</h3></article>
+<article data-gfx='10729'><img src='dolls/doll_10729.png' width='100' height='96' alt=''><h3>펭귄 #10729</h3></article>
+<article data-gfx='10732'><img src='dolls/doll_10732.png' width='100' height='96' alt=''><h3>펭귄 #10732</h3></article>
+<article data-gfx='10735'><img src='dolls/doll_10735.png' width='100' height='96' alt=''><h3>펭귄 #10735</h3></article>
+<article data-gfx='10738'><img src='dolls/doll_10738.png' width='100' height='96' alt=''><h3>펭귄 #10738</h3></article>
+<article data-gfx='12539'><img src='dolls/doll_12539.png' width='100' height='96' alt=''><h3>#12539</h3></article>
+<article data-gfx='12574'><img src='dolls/doll_12574.png' width='100' height='96' alt=''><h3>#12574</h3></article>
+<article data-gfx='12620'><img src='dolls/doll_12620.png' width='100' height='96' alt=''><h3>#12620</h3></article>
+<article data-gfx='12624'><img src='dolls/doll_12624.png' width='100' height='96' alt=''><h3>#12624</h3></article>
+<article data-gfx='12641'><img src='dolls/doll_12641.png' width='100' height='96' alt=''><h3>#12641</h3></article>
+<article data-gfx='12991'><img src='dolls/doll_12991.png' width='100' height='96' alt=''><h3>#12991</h3></article>
+<article data-gfx='13183'><img src='dolls/doll_13183.png' width='100' height='96' alt=''><h3>#13183</h3></article>
+<article data-gfx='13187'><img src='dolls/doll_13187.png' width='100' height='96' alt=''><h3>#13187</h3></article>
+<article data-gfx='13191'><img src='dolls/doll_13191.png' width='100' height='96' alt=''><h3>#13191</h3></article>
+<article data-gfx='13250'><img src='dolls/doll_13250.png' width='100' height='96' alt=''><h3>#13250</h3></article>
+<article data-gfx='13254'><img src='dolls/doll_13254.png' width='100' height='96' alt=''><h3>#13254</h3></article>
+<article data-gfx='13258'><img src='dolls/doll_13258.png' width='100' height='96' alt=''><h3>#13258</h3></article>
+<article data-gfx='13420'><img src='dolls/doll_13420.png' width='100' height='96' alt=''><h3>#13420</h3></article>
+<article data-gfx='13464'><img src='dolls/doll_13464.png' width='100' height='96' alt=''><h3>#13464</h3></article>
+<article data-gfx='13516'><img src='dolls/doll_13516.png' width='100' height='96' alt=''><h3>#13516</h3></article>
+<article data-gfx='13520'><img src='dolls/doll_13520.png' width='100' height='96' alt=''><h3>#13520</h3></article>
+<article data-gfx='13524'><img src='dolls/doll_13524.png' width='100' height='96' alt=''><h3>#13524</h3></article>
+<article data-gfx='13573'><img src='dolls/doll_13573.png' width='100' height='96' alt=''><h3>#13573</h3></article>
+<article data-gfx='13577'><img src='dolls/doll_13577.png' width='100' height='96' alt=''><h3>#13577</h3></article>
+<article data-gfx='14460'><img src='dolls/doll_14460.png' width='100' height='96' alt=''><h3>#14460</h3></article>
+<article data-gfx='14464'><img src='dolls/doll_14464.png' width='100' height='96' alt=''><h3>#14464</h3></article>
+<article data-gfx='16064'><img src='dolls/doll_16064.png' width='100' height='96' alt=''><h3>#16064</h3></article>
+<article data-gfx='17089'><img src='dolls/doll_17089.png' width='100' height='96' alt=''><h3>#17089</h3></article>
+<article data-gfx='18319'><img src='dolls/doll_18319.png' width='100' height='96' alt=''><h3>#18319</h3></article>
+<article data-gfx='18323'><img src='dolls/doll_18323.png' width='100' height='96' alt=''><h3>#18323</h3></article>
+<article data-gfx='18327'><img src='dolls/doll_18327.png' width='100' height='96' alt=''><h3>#18327</h3></article>
+<article data-gfx='18584'><img src='dolls/doll_18584.png' width='100' height='96' alt=''><h3>#18584</h3></article>
+<article data-gfx='19106'><img src='dolls/doll_19106.png' width='100' height='96' alt=''><h3>#19106</h3></article>
+<article data-gfx='19129'><img src='dolls/doll_19129.png' width='100' height='96' alt=''><h3>#19129</h3></article>
+<article data-gfx='19133'><img src='dolls/doll_19133.png' width='100' height='96' alt=''><h3>#19133</h3></article>
+<article data-gfx='19137'><img src='dolls/doll_19137.png' width='100' height='96' alt=''><h3>#19137</h3></article>
+<article data-gfx='19141'><img src='dolls/doll_19141.png' width='100' height='96' alt=''><h3>#19141</h3></article>
+<article data-gfx='19145'><img src='dolls/doll_19145.png' width='100' height='96' alt=''><h3>#19145</h3></article>
+<article data-gfx='19802'><img src='dolls/doll_19802.png' width='100' height='96' alt=''><h3>#19802</h3></article>
+<article data-gfx='20121'><img src='dolls/doll_20121.png' width='100' height='96' alt=''><h3>#20121</h3></article>
+<article data-gfx='21151'><img src='dolls/doll_21151.png' width='100' height='96' alt=''><h3>#21151</h3></article>
+<article data-gfx='21214'><img src='dolls/doll_21214.png' width='100' height='96' alt=''><h3>#21214</h3></article>
+<article data-gfx='21216'><img src='dolls/doll_21216.png' width='100' height='96' alt=''><h3>#21216</h3></article>
+<article data-gfx='21218'><img src='dolls/doll_21218.png' width='100' height='96' alt=''><h3>#21218</h3></article>
+<article data-gfx='21221'><img src='dolls/doll_21221.png' width='100' height='96' alt=''><h3>#21221</h3></article>
+<article data-gfx='21224'><img src='dolls/doll_21224.png' width='100' height='96' alt=''><h3>#21224</h3></article>
+<article data-gfx='21230'><img src='dolls/doll_21230.png' width='100' height='96' alt=''><h3>#21230</h3></article>
+<article data-gfx='21233'><img src='dolls/doll_21233.png' width='100' height='96' alt=''><h3>#21233</h3></article>
+<article data-gfx='21236'><img src='dolls/doll_21236.png' width='100' height='96' alt=''><h3>#21236</h3></article>
+<article data-gfx='21239'><img src='dolls/doll_21239.png' width='100' height='96' alt=''><h3>#21239</h3></article>
+<article data-gfx='21242'><img src='dolls/doll_21242.png' width='100' height='96' alt=''><h3>#21242</h3></article>
+<article data-gfx='21246'><img src='dolls/doll_21246.png' width='100' height='96' alt=''><h3>#21246</h3></article>
+<article data-gfx='21249'><img src='dolls/doll_21249.png' width='100' height='96' alt=''><h3>#21249</h3></article>
+<article data-gfx='21253'><img src='dolls/doll_21253.png' width='100' height='96' alt=''><h3>#21253</h3></article>
+<article data-gfx='21257'><img src='dolls/doll_21257.png' width='100' height='96' alt=''><h3>#21257</h3></article>
+<article data-gfx='21261'><img src='dolls/doll_21261.png' width='100' height='96' alt=''><h3>#21261</h3></article>
+<article data-gfx='21265'><img src='dolls/doll_21265.png' width='100' height='96' alt=''><h3>#21265</h3></article>
+<article data-gfx='21268'><img src='dolls/doll_21268.png' width='100' height='96' alt=''><h3>#21268</h3></article>
+<article data-gfx='21272'><img src='dolls/doll_21272.png' width='100' height='96' alt=''><h3>#21272</h3></article>
+<article data-gfx='22001'><img src='dolls/doll_22001.png' width='100' height='96' alt=''><h3>#22001</h3></article>
+<article data-gfx='22006'><img src='dolls/doll_22006.png' width='100' height='96' alt=''><h3>#22006</h3></article>
+<article data-gfx='22011'><img src='dolls/doll_22011.png' width='100' height='96' alt=''><h3>#22011</h3></article>
+<article data-gfx='22021'><img src='dolls/doll_22021.png' width='100' height='96' alt=''><h3>#22021</h3></article>
+<article data-gfx='22026'><img src='dolls/doll_22026.png' width='100' height='96' alt=''><h3>#22026</h3></article>
+<article data-gfx='22031'><img src='dolls/doll_22031.png' width='100' height='96' alt=''><h3>#22031</h3></article>
+<article data-gfx='22036'><img src='dolls/doll_22036.png' width='100' height='96' alt=''><h3>#22036</h3></article>
+<article data-gfx='22041'><img src='dolls/doll_22041.png' width='100' height='96' alt=''><h3>#22041</h3></article>
+<article data-gfx='22046'><img src='dolls/doll_22046.png' width='100' height='96' alt=''><h3>#22046</h3></article>
+<article data-gfx='22051'><img src='dolls/doll_22051.png' width='100' height='96' alt=''><h3>#22051</h3></article>
+<article data-gfx='22066'><img src='dolls/doll_22066.png' width='100' height='96' alt=''><h3>#22066</h3></article>
+<article data-gfx='22071'><img src='dolls/doll_22071.png' width='100' height='96' alt=''><h3>#22071</h3></article>
+<article data-gfx='22076'><img src='dolls/doll_22076.png' width='100' height='96' alt=''><h3>#22076</h3></article>
+<article data-gfx='22081'><img src='dolls/doll_22081.png' width='100' height='96' alt=''><h3>#22081</h3></article>
+<article data-gfx='22086'><img src='dolls/doll_22086.png' width='100' height='96' alt=''><h3>#22086</h3></article>
+<article data-gfx='22091'><img src='dolls/doll_22091.png' width='100' height='96' alt=''><h3>#22091</h3></article>
+<article data-gfx='22096'><img src='dolls/doll_22096.png' width='100' height='96' alt=''><h3>#22096</h3></article>
+<article data-gfx='22106'><img src='dolls/doll_22106.png' width='100' height='96' alt=''><h3>#22106</h3></article>
+<article data-gfx='22121'><img src='dolls/doll_22121.png' width='100' height='96' alt=''><h3>#22121</h3></article>
+<article data-gfx='22323'><img src='dolls/doll_22323.png' width='100' height='96' alt=''><h3>#22323</h3></article>
+<article data-gfx='22476'><img src='dolls/doll_22476.png' width='100' height='96' alt=''><h3>#22476</h3></article>
+<article data-gfx='23564'><img src='dolls/doll_23564.png' width='100' height='96' alt=''><h3>#23564</h3></article>
+<article data-gfx='23566'><img src='dolls/doll_23566.png' width='100' height='96' alt=''><h3>#23566</h3></article>
 </div></section>
 <!-- dolls:end -->
 <section id="pets" hidden aria-labelledby="petTitle">
