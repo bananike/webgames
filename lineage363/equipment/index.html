@@ -432,10 +432,10 @@ a.buyback-label{color:var(--gold)}
 
 <!-- dolls:start -->
 <section id="dolls" hidden aria-labelledby="doll-title">
-<h2 id="doll-title">마법인형 능력치<small>본섭 9종 · 후보 47종</small></h2>
+<h2 id="doll-title">마법인형 능력치<small>본섭 9종 · 후보 49종</small></h2>
 <div class="d-info"><p><b>공통 효과</b>　아이템 자동 줍기 · 최대 HP +30 · 최대 MP +30 · MR +10</p>
-<p>본섭 9종에는 공통 효과가 적용됩니다. 후보 47종의 이름과 공통·개별 효과는 모두 검토 중이며 아직 본섭에 적용되지 않았습니다.</p></div>
-<div class="ds-tools"><input id="ds-query" type="search" aria-label="인형 검색" placeholder="인형 이름, 외형 번호, 효과 검색"><select id="ds-status" aria-label="적용 상태"><option value="">전체</option><option>본섭</option><option>후보</option></select><output id="ds-count" aria-live="polite">56종</output></div>
+<p>본섭 9종에는 공통 효과가 적용됩니다. 후보 49종의 이름과 공통·개별 효과는 모두 검토 중이며 아직 본섭에 적용되지 않았습니다.</p></div>
+<div class="ds-tools"><input id="ds-query" type="search" aria-label="인형 검색" placeholder="인형 이름, 외형 번호, 효과 검색"><select id="ds-status" aria-label="적용 상태"><option value="">전체</option><option>본섭</option><option>후보</option></select><output id="ds-count" aria-live="polite">58종</output></div>
 <div class="ds-list" tabindex="0" aria-label="마법인형 능력치 목록"><table aria-labelledby="doll-title"><thead><tr><th>인형 · 번호</th><th>상태</th><th>개별 추가 효과</th></tr></thead><tbody>
 <tr data-id="6100" data-status="본섭"><td><span style="background-image:url('dolls/doll_6100.png')"></span><b>버그베어</b><small>#6100</small></td><td>본섭</td><td>자연 회복 시 HP +20 · 무게 제한 무시</td></tr>
 <tr data-id="5919" data-status="본섭"><td><span style="background-image:url('dolls/doll_5919.png')"></span><b>서큐버스</b><small>#5919</small></td><td>본섭</td><td>60초마다 MP 15 회복</td></tr>
@@ -446,8 +446,10 @@ a.buyback-label{color:var(--gold)}
 <tr data-id="6480" data-status="본섭"><td><span style="background-image:url('dolls/doll_6480.png')"></span><b>설인</b><small>#6480</small></td><td>본섭</td><td>AC -3 · 물 속성 저항 +7</td></tr>
 <tr data-id="7050" data-status="본섭"><td><span style="background-image:url('dolls/doll_7050.png')"></span><b>허수아비</b><small>#7050</small></td><td>본섭</td><td>근거리·원거리 명중 +2</td></tr>
 <tr data-id="7047" data-status="본섭"><td><span style="background-image:url('dolls/doll_7047.png')"></span><b>코카트리스</b><small>#7047</small></td><td>본섭</td><td>원거리 명중 +1 · 원거리 피해 +1</td></tr>
-<tr data-id="12620" data-status="후보"><td><span style="background-image:url('dolls/doll_12620.png')"></span><b>파푸리온</b><small>#12620</small></td><td>후보</td><td>SP +1 · 물 속성 저항 +10</td></tr>
+<tr data-id="12628" data-status="후보"><td><span style="background-image:url('dolls/doll_12628.png')"></span><b>파푸리온</b><small>#12628</small></td><td>후보</td><td>SP +1 · 물 속성 저항 +10</td></tr>
 <tr data-id="12624" data-status="후보"><td><span style="background-image:url('dolls/doll_12624.png')"></span><b>발라카스</b><small>#12624</small></td><td>후보</td><td>근거리 피해 +2 · 불 속성 저항 +10</td></tr>
+<tr data-id="12604" data-status="후보"><td><span style="background-image:url('dolls/doll_12604.png')"></span><b>안타라스</b><small>#12604</small></td><td>후보</td><td>물리 피해 감소 +1 · 땅 속성 저항 +10</td></tr>
+<tr data-id="12620" data-status="후보"><td><span style="background-image:url('dolls/doll_12620.png')"></span><b>린드비오르</b><small>#12620</small></td><td>후보</td><td>원거리 명중 +2 · 바람 속성 저항 +10</td></tr>
 <tr data-id="12641" data-status="후보"><td><span style="background-image:url('dolls/doll_12641.png')"></span><b>흑장로</b><small>#12641</small></td><td>후보</td><td>원거리 회피 +2 · AC -1</td></tr>
 <tr data-id="13520" data-status="후보"><td><span style="background-image:url('dolls/doll_13520.png')"></span><b>데스나이트</b><small>#13520</small></td><td>후보</td><td>근거리 명중 +2 · AC -1</td></tr>
 <tr data-id="13524" data-status="후보"><td><span style="background-image:url('dolls/doll_13524.png')"></span><b>시어</b><small>#13524</small></td><td>후보</td><td>마법 명중 +1 · 추가 MR +5</td></tr>
@@ -502,7 +504,7 @@ a.buyback-label{color:var(--gold)}
 })();
 </script>
 <h2 class="d-next">본섭 인형<small>9종</small></h2>
-<div class="d-jump"><a href="#dolls" onclick="document.getElementById('extra-dolls').scrollIntoView();return false">신규 후보 17종 ↓</a><a href="#dolls" onclick="document.getElementById('tested-dolls').scrollIntoView();return false">캐릭터 14종 ↓</a><a href="#dolls" onclick="document.getElementById('waiting-dolls').scrollIntoView();return false">몬스터 인형 16종 ↓</a><a href="#dolls" onclick="document.getElementById('more-dolls').scrollIntoView();return false">기타 외형 79개 ↓</a></div>
+<div class="d-jump"><a href="#dolls" onclick="document.getElementById('extra-dolls').scrollIntoView();return false">신규 후보 19종 ↓</a><a href="#dolls" onclick="document.getElementById('tested-dolls').scrollIntoView();return false">캐릭터 14종 ↓</a><a href="#dolls" onclick="document.getElementById('waiting-dolls').scrollIntoView();return false">몬스터 인형 16종 ↓</a><a href="#dolls" onclick="document.getElementById('more-dolls').scrollIntoView();return false">기타 외형 79개 ↓</a></div>
 <div class="d-info"><p>결정체 <b>50개</b>로 인형 한 마리를 <b>30분</b> 동안 소환합니다. 인형을 다시 사용하면 소환이 해제됩니다.</p>
 <p>소환 중에는 <b>최대 HP +30 · 최대 MP +30 · MR +10</b>과 아래 인형별 효과가 함께 적용됩니다.</p>
 <details><summary>자동 수집 범위와 조건</summary><p>1.5초마다 주인 시야 안에서 주인과 인형 양쪽으로부터 각각 20칸 이내에 있는 물품을 찾습니다. 인형이 물품까지 걸어가 주워 오면 채팅으로 알려 줍니다. 다른 사람의 물품과 가방 칸을 초과하는 물품은 줍지 않습니다. 주인이 투명해지면 수집을 멈추고 투명이 풀리면 다시 시작합니다.</p></details></div>
@@ -517,12 +519,14 @@ a.buyback-label{color:var(--gold)}
 <article><img src='dolls/doll_7050.png' alt='' width='100' height='96'><div><h3>허수아비</h3><p>근거리·원거리 명중 +2</p><small>아르카 주머니 미포함</small></div></article>
 <article><img src='dolls/doll_7047.png' alt='' width='100' height='96'><div><h3>코카트리스</h3><p>원거리 명중 +1 · 원거리 피해 +1</p><small>아르카 주머니 3.5%</small></div></article>
 </div>
-<div class="d-next" id="extra-dolls"><h2>신규 인형 후보<small>17종</small></h2>
-<div class="d-info"><p><b>본섭 적용 전</b> · 아래 후보 47종의 이름과 효과는 검토 중입니다.</p>
+<div class="d-next" id="extra-dolls"><h2>신규 인형 후보<small>19종</small></h2>
+<div class="d-info"><p><b>본섭 적용 전</b> · 아래 후보 49종의 이름과 효과는 검토 중입니다.</p>
 <p>공통 추천 효과는 <b>아이템 자동 줍기 · 최대 HP +30 · 최대 MP +30 · MR +10</b>입니다. 각 카드에는 공통 효과에 더해지는 능력치만 표시합니다.</p></div></div>
 <div class="d-picks" id="named-gallery">
-<article data-gfx='12620'><img src='dolls/doll_12620.png' width='100' height='96' alt=''><div><small>#12620 · 마법</small><h3>파푸리온</h3><p>SP +1 &#183; 물 속성 저항 +10</p></div></article>
+<article data-gfx='12628'><img src='dolls/doll_12628.png' width='100' height='96' alt=''><div><small>#12628 · 마법</small><h3>파푸리온</h3><p>SP +1 &#183; 물 속성 저항 +10</p></div></article>
 <article data-gfx='12624'><img src='dolls/doll_12624.png' width='100' height='96' alt=''><div><small>#12624 · 근거리</small><h3>발라카스</h3><p>근거리 피해 +2 &#183; 불 속성 저항 +10</p></div></article>
+<article data-gfx='12604'><img src='dolls/doll_12604.png' width='100' height='96' alt=''><div><small>#12604 · 방어</small><h3>안타라스</h3><p>물리 피해 감소 +1 &#183; 땅 속성 저항 +10</p></div></article>
+<article data-gfx='12620'><img src='dolls/doll_12620.png' width='100' height='96' alt=''><div><small>#12620 · 원거리</small><h3>린드비오르</h3><p>원거리 명중 +2 &#183; 바람 속성 저항 +10</p></div></article>
 <article data-gfx='12641'><img src='dolls/doll_12641.png' width='100' height='96' alt=''><div><small>#12641 · 회피</small><h3>흑장로</h3><p>원거리 회피 +2 &#183; AC -1</p></div></article>
 <article data-gfx='13520'><img src='dolls/doll_13520.png' width='100' height='96' alt=''><div><small>#13520 · 근거리</small><h3>데스나이트</h3><p>근거리 명중 +2 &#183; AC -1</p></div></article>
 <article data-gfx='13524'><img src='dolls/doll_13524.png' width='100' height='96' alt=''><div><small>#13524 · 마법</small><h3>시어</h3><p>마법 명중 +1 &#183; 추가 MR +5</p></div></article>
