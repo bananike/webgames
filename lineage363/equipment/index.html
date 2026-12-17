@@ -260,6 +260,9 @@ a.buyback-label{color:var(--gold)}
 #dolls details{margin-top:14px;color:var(--sub)}
 #dolls summary{cursor:pointer;color:var(--mint);font-weight:700}
 
+#dolls em[data-rank]{display:inline-block;white-space:nowrap;padding:1px 5px;border-radius:4px;font:600 12px/1.6 sans-serif;background:#32413e;color:#c4e3d8;vertical-align:middle}
+#dolls em[data-rank="레어"]{background:#203f5c;color:#a9d9ff}
+#dolls em[data-rank="슈퍼레어"]{background:#49315e;color:#ebc4ff}
 #dolls .ds-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}
 #dolls .ds-tools input{flex:1 1 235px;width:auto;min-width:0}
 #dolls .ds-tools select{width:auto;max-width:100%}
@@ -269,13 +272,13 @@ a.buyback-label{color:var(--gold)}
 #dolls .ds-list :is(th,td){white-space:normal;overflow-wrap:anywhere;padding:8px 12px;font-size:14px;text-align:left;vertical-align:middle;line-height:1.5}
 #dolls .ds-list th{position:sticky;top:0;z-index:1;background:#2a3430}
 #dolls .ds-list th:first-child{width:32%}
-#dolls .ds-list th:nth-child(2){width:74px}
+#dolls .ds-list th:nth-child(2){width:98px}
 #dolls .ds-list td:nth-child(2){color:var(--gold)}
 #dolls .ds-list [data-status="본섭"] td:nth-child(2){color:var(--mint)}
 #dolls .ds-list td span{float:left;width:48px;height:46px;margin-right:8px;background-size:contain;background-repeat:no-repeat;background-position:center}
 #dolls .ds-list small{display:block;color:var(--sub);font-size:12px}
 #dolls .ds-list tr[hidden]{display:none}
-@media(max-width:600px){#dolls .ds-list :is(th,td){font-size:13px;padding:7px 5px}#dolls .ds-list th:nth-child(2){width:42px}#dolls .ds-list td span{display:none}#dolls .ds-list th:first-child{width:34%}}
+@media(max-width:600px){#dolls .ds-list :is(th,td){font-size:13px;padding:7px 5px}#dolls .ds-list th:nth-child(2){width:68px}#dolls .ds-list td span{display:none}#dolls .ds-list th:first-child{width:34%}}
 #dolls .d-jump{display:flex;gap:8px 16px;flex-wrap:wrap;margin:8px 0 16px}
 #dolls .d-next{scroll-margin-top:72px}
 #dolls .d-preview small,#dolls .d-missing small{color:var(--sub);font-variant-numeric:tabular-nums}
@@ -434,73 +437,73 @@ a.buyback-label{color:var(--gold)}
 <section id="dolls" hidden aria-labelledby="doll-title">
 <h2 id="doll-title">마법인형 능력치<small>본섭 9종 · 후보 49종</small></h2>
 <div class="d-info"><p><b>공통 효과</b>　아이템 자동 줍기 · 최대 HP +30 · 최대 MP +30 · MR +10</p>
-<p>본섭 9종에는 공통 효과가 적용됩니다. 후보 49종의 이름과 공통·개별 효과는 모두 검토 중이며 아직 본섭에 적용되지 않았습니다.</p></div>
-<div class="ds-tools"><input id="ds-query" type="search" aria-label="인형 검색" placeholder="인형 이름, 외형 번호, 효과 검색"><select id="ds-status" aria-label="적용 상태"><option value="">전체</option><option>본섭</option><option>후보</option></select><output id="ds-count" aria-live="polite">58종</output></div>
-<div class="ds-list" tabindex="0" aria-label="마법인형 능력치 목록"><table aria-labelledby="doll-title"><thead><tr><th>인형 · 번호</th><th>상태</th><th>개별 추가 효과</th></tr></thead><tbody>
-<tr data-id="6100" data-status="본섭"><td><span style="background-image:url('dolls/doll_6100.png')"></span><b>버그베어</b><small>#6100</small></td><td>본섭</td><td>자연 회복 시 HP +20 · 무게 제한 무시</td></tr>
-<tr data-id="5919" data-status="본섭"><td><span style="background-image:url('dolls/doll_5919.png')"></span><b>서큐버스</b><small>#5919</small></td><td>본섭</td><td>60초마다 MP 15 회복</td></tr>
-<tr data-id="6096" data-status="본섭"><td><span style="background-image:url('dolls/doll_6096.png')"></span><b>늑대인간</b><small>#6096</small></td><td>본섭</td><td>근거리 공격 시 3% 확률 추가 피해 15</td></tr>
-<tr data-id="6443" data-status="본섭"><td><span style="background-image:url('dolls/doll_6443.png')"></span><b>장로</b><small>#6443</small></td><td>본섭</td><td>60초마다 MP 15 회복</td></tr>
-<tr data-id="6449" data-status="본섭"><td><span style="background-image:url('dolls/doll_6449.png')"></span><b>크러스트시안</b><small>#6449</small></td><td>본섭</td><td>근거리 공격 시 3% 확률 추가 피해 15</td></tr>
-<tr data-id="6452" data-status="본섭"><td><span style="background-image:url('dolls/doll_6452.png')"></span><b>스톤 골렘</b><small>#6452</small></td><td>본섭</td><td>물리 피격 시 4% 확률 피해 15 감소</td></tr>
-<tr data-id="6480" data-status="본섭"><td><span style="background-image:url('dolls/doll_6480.png')"></span><b>설인</b><small>#6480</small></td><td>본섭</td><td>AC -3 · 물 속성 저항 +7</td></tr>
-<tr data-id="7050" data-status="본섭"><td><span style="background-image:url('dolls/doll_7050.png')"></span><b>허수아비</b><small>#7050</small></td><td>본섭</td><td>근거리·원거리 명중 +2</td></tr>
-<tr data-id="7047" data-status="본섭"><td><span style="background-image:url('dolls/doll_7047.png')"></span><b>코카트리스</b><small>#7047</small></td><td>본섭</td><td>원거리 명중 +1 · 원거리 피해 +1</td></tr>
-<tr data-id="12628" data-status="후보"><td><span style="background-image:url('dolls/doll_12628.png')"></span><b>파푸리온</b><small>#12628</small></td><td>후보</td><td>SP +1 · 물 속성 저항 +10</td></tr>
-<tr data-id="12624" data-status="후보"><td><span style="background-image:url('dolls/doll_12624.png')"></span><b>발라카스</b><small>#12624</small></td><td>후보</td><td>근거리 피해 +2 · 불 속성 저항 +10</td></tr>
-<tr data-id="12604" data-status="후보"><td><span style="background-image:url('dolls/doll_12604.png')"></span><b>안타라스</b><small>#12604</small></td><td>후보</td><td>물리 피해 감소 +1 · 땅 속성 저항 +10</td></tr>
-<tr data-id="12620" data-status="후보"><td><span style="background-image:url('dolls/doll_12620.png')"></span><b>린드비오르</b><small>#12620</small></td><td>후보</td><td>원거리 명중 +2 · 바람 속성 저항 +10</td></tr>
-<tr data-id="12641" data-status="후보"><td><span style="background-image:url('dolls/doll_12641.png')"></span><b>흑장로</b><small>#12641</small></td><td>후보</td><td>원거리 회피 +2 · AC -1</td></tr>
-<tr data-id="13520" data-status="후보"><td><span style="background-image:url('dolls/doll_13520.png')"></span><b>데스나이트</b><small>#13520</small></td><td>후보</td><td>근거리 명중 +2 · AC -1</td></tr>
-<tr data-id="13524" data-status="후보"><td><span style="background-image:url('dolls/doll_13524.png')"></span><b>시어</b><small>#13524</small></td><td>후보</td><td>마법 명중 +1 · 추가 MR +5</td></tr>
-<tr data-id="13573" data-status="후보"><td><span style="background-image:url('dolls/doll_13573.png')"></span><b>용암골렘</b><small>#13573</small></td><td>후보</td><td>물리 피해 감소 +1 · 추가 HP +40</td></tr>
-<tr data-id="13577" data-status="후보"><td><span style="background-image:url('dolls/doll_13577.png')"></span><b>아이스골렘</b><small>#13577</small></td><td>후보</td><td>AC -2 · 물 속성 저항 +15</td></tr>
-<tr data-id="14460" data-status="후보"><td><span style="background-image:url('dolls/doll_14460.png')"></span><b>구미호</b><small>#14460</small></td><td>후보</td><td>60초마다 HP 40 · MP 8 회복</td></tr>
-<tr data-id="20121" data-status="후보"><td><span style="background-image:url('dolls/doll_20121.png')"></span><b>제니스퀸</b><small>#20121</small></td><td>후보</td><td>원거리 피해 +2 · 바람 속성 저항 +10</td></tr>
-<tr data-id="21224" data-status="후보"><td><span style="background-image:url('dolls/doll_21224.png')"></span><b>스피리드</b><small>#21224</small></td><td>후보</td><td>추가 HP +40 · 60초마다 HP 60 회복</td></tr>
-<tr data-id="21236" data-status="후보"><td><span style="background-image:url('dolls/doll_21236.png')"></span><b>바포메트</b><small>#21236</small></td><td>후보</td><td>근거리 피해 +1 · 근거리 치명타 확률 +1%p</td></tr>
-<tr data-id="21246" data-status="후보"><td><span style="background-image:url('dolls/doll_21246.png')"></span><b>커츠</b><small>#21246</small></td><td>후보</td><td>방패 착용 시 물리 피해 감소 +2</td></tr>
-<tr data-id="21253" data-status="후보"><td><span style="background-image:url('dolls/doll_21253.png')"></span><b>피닉스</b><small>#21253</small></td><td>후보</td><td>SP +1 · 불 속성 저항 +10</td></tr>
-<tr data-id="22036" data-status="후보"><td><span style="background-image:url('dolls/doll_22036.png')"></span><b>잭오랜턴</b><small>#22036</small></td><td>후보</td><td>근거리 명중 +1 · 공격 적중 시 3% 확률로 HP 15 회복</td></tr>
-<tr data-id="22086" data-status="후보"><td><span style="background-image:url('dolls/doll_22086.png')"></span><b>하피</b><small>#22086</small></td><td>후보</td><td>추가 MR +8 · 60초마다 MP 8 회복</td></tr>
-<tr data-id="22096" data-status="후보"><td><span style="background-image:url('dolls/doll_22096.png')"></span><b>병정개미</b><small>#22096</small></td><td>후보</td><td>근거리 적중 시 5% 확률로 추가 피해 15 · 근거리 명중 +1</td></tr>
-<tr data-id="13464" data-status="후보"><td><span style="background-image:url('dolls/doll_13464.png')"></span><b>데몬</b><small>#13464</small></td><td>후보</td><td>근거리 피해 +2 · 추가 HP +30</td></tr>
-<tr data-id="9377" data-status="후보"><td><span style="background-image:url('dolls/doll_9377.png')"></span><b>마법사(여)</b><small>#9377</small></td><td>후보</td><td>SP +1 · 60초마다 MP 6 회복</td></tr>
-<tr data-id="9381" data-status="후보"><td><span style="background-image:url('dolls/doll_9381.png')"></span><b>마법사(남)</b><small>#9381</small></td><td>후보</td><td>SP +1 · 60초마다 MP 6 회복</td></tr>
-<tr data-id="9385" data-status="후보"><td><span style="background-image:url('dolls/doll_9385.png')"></span><b>용기사(여)</b><small>#9385</small></td><td>후보</td><td>근거리 피해 +1 · 60초마다 HP 60 회복</td></tr>
-<tr data-id="9388" data-status="후보"><td><span style="background-image:url('dolls/doll_9388.png')"></span><b>용기사(남)</b><small>#9388</small></td><td>후보</td><td>근거리 피해 +1 · 60초마다 HP 60 회복</td></tr>
-<tr data-id="9391" data-status="후보"><td><span style="background-image:url('dolls/doll_9391.png')"></span><b>다크엘프(남)</b><small>#9391</small></td><td>후보</td><td>근거리 명중 +2 · 근거리 피해 +1</td></tr>
-<tr data-id="9395" data-status="후보"><td><span style="background-image:url('dolls/doll_9395.png')"></span><b>다크엘프(여)</b><small>#9395</small></td><td>후보</td><td>근거리 명중 +2 · 근거리 피해 +1</td></tr>
-<tr data-id="9398" data-status="후보"><td><span style="background-image:url('dolls/doll_9398.png')"></span><b>요정(남)</b><small>#9398</small></td><td>후보</td><td>원거리 명중 +2 · 원거리 피해 +1</td></tr>
-<tr data-id="9401" data-status="후보"><td><span style="background-image:url('dolls/doll_9401.png')"></span><b>요정(여)</b><small>#9401</small></td><td>후보</td><td>원거리 명중 +2 · 원거리 피해 +1</td></tr>
-<tr data-id="9404" data-status="후보"><td><span style="background-image:url('dolls/doll_9404.png')"></span><b>환술사(남)</b><small>#9404</small></td><td>후보</td><td>키링크 피해 +1 · 60초마다 MP 8 회복</td></tr>
-<tr data-id="9407" data-status="후보"><td><span style="background-image:url('dolls/doll_9407.png')"></span><b>환술사(여)</b><small>#9407</small></td><td>후보</td><td>키링크 피해 +1 · 60초마다 MP 8 회복</td></tr>
-<tr data-id="9411" data-status="후보"><td><span style="background-image:url('dolls/doll_9411.png')"></span><b>기사(남)</b><small>#9411</small></td><td>후보</td><td>AC -2 · 물리 피해 감소 +1</td></tr>
-<tr data-id="9414" data-status="후보"><td><span style="background-image:url('dolls/doll_9414.png')"></span><b>기사(여)</b><small>#9414</small></td><td>후보</td><td>AC -2 · 물리 피해 감소 +1</td></tr>
-<tr data-id="9635" data-status="후보"><td><span style="background-image:url('dolls/doll_9635.png')"></span><b>왕자</b><small>#9635</small></td><td>후보</td><td>최대 HP +50 · 60초마다 MP 10 회복</td></tr>
-<tr data-id="9638" data-status="후보"><td><span style="background-image:url('dolls/doll_9638.png')"></span><b>공주</b><small>#9638</small></td><td>후보</td><td>최대 HP +50 · 60초마다 MP 10 회복</td></tr>
-<tr data-id="8539" data-status="후보"><td><span style="background-image:url('dolls/doll_8539.png')"></span><b>자이언트</b><small>#8539</small></td><td>후보</td><td>최대 HP +60 · 근거리 명중 +1</td></tr>
-<tr data-id="8542" data-status="후보"><td><span style="background-image:url('dolls/doll_8542.png')"></span><b>자이언트</b><small>#8542</small></td><td>후보</td><td>최대 HP +40 · 근거리 피해 +1</td></tr>
-<tr data-id="8545" data-status="후보"><td><span style="background-image:url('dolls/doll_8545.png')"></span><b>자이언트</b><small>#8545</small></td><td>후보</td><td>최대 HP +30 · 물리 피해 감소 +1</td></tr>
-<tr data-id="6483" data-status="후보"><td><span style="background-image:url('dolls/doll_6483.png')"></span><b>라미아</b><small>#6483</small></td><td>후보</td><td>마법 명중 +1 · 60초마다 MP 6 회복</td></tr>
-<tr data-id="7053" data-status="후보"><td><span style="background-image:url('dolls/doll_7053.png')"></span><b>리치</b><small>#7053</small></td><td>후보</td><td>SP +1 · 최대 MP +40</td></tr>
-<tr data-id="8549" data-status="후보"><td><span style="background-image:url('dolls/doll_8549.png')"></span><b>사이클롭스</b><small>#8549</small></td><td>후보</td><td>근거리 명중 +3</td></tr>
-<tr data-id="8600" data-status="후보"><td><span style="background-image:url('dolls/doll_8600.png')"></span><b>사이클롭스</b><small>#8600</small></td><td>후보</td><td>근거리 피해 +2 · 땅 속성 저항 +10</td></tr>
-<tr data-id="8602" data-status="후보"><td><span style="background-image:url('dolls/doll_8602.png')"></span><b>사이클롭스</b><small>#8602</small></td><td>후보</td><td>근거리 적중 시 5% 확률로 추가 피해 20</td></tr>
-<tr data-id="8741" data-status="후보"><td><span style="background-image:url('dolls/doll_8741.png')"></span><b>에틴</b><small>#8741</small></td><td>후보</td><td>AC -2 · 최대 HP +30</td></tr>
-<tr data-id="8743" data-status="후보"><td><span style="background-image:url('dolls/doll_8743.png')"></span><b>에틴</b><small>#8743</small></td><td>후보</td><td>물리 피해 감소 +1 · 땅 속성 저항 +10</td></tr>
-<tr data-id="8744" data-status="후보"><td><span style="background-image:url('dolls/doll_8744.png')"></span><b>에틴</b><small>#8744</small></td><td>후보</td><td>근거리 피해 +1 · 60초마다 HP 50 회복</td></tr>
-<tr data-id="6477" data-status="후보"><td><span style="background-image:url('dolls/doll_6477.png')"></span><b>씨댄서</b><small>#6477</small></td><td>후보</td><td>원거리 명중 +1 · 60초마다 MP 8 회복</td></tr>
-<tr data-id="8650" data-status="후보"><td><span style="background-image:url('dolls/doll_8650.png')"></span><b>인어</b><small>#8650</small></td><td>후보</td><td>물 속성 저항 +15 · 60초마다 MP 8 회복</td></tr>
-<tr data-id="8653" data-status="후보"><td><span style="background-image:url('dolls/doll_8653.png')"></span><b>인어</b><small>#8653</small></td><td>후보</td><td>최대 MP +40 · 60초마다 MP 10 회복</td></tr>
-<tr data-id="8656" data-status="후보"><td><span style="background-image:url('dolls/doll_8656.png')"></span><b>인어</b><small>#8656</small></td><td>후보</td><td>치유 마법 회복량 +5% · 최대 MP +30</td></tr>
-<tr data-id="7257" data-status="후보"><td><span style="background-image:url('dolls/doll_7257.png')"></span><b>스파토이</b><small>#7257</small></td><td>후보</td><td>근거리 피해 +2 · 스턴 내성 +10</td></tr>
+<p><b>등급안</b>　일반 30종 · 레어 10종(보스) · 슈퍼레어 18종(캐릭터 14종과 용 4종)</p><p>기존 일반 인형 9종을 기준으로 레어는 주력 효과를 강화하고 슈퍼레어는 직업이나 속성에 맞는 효과를 더했습니다.</p><p>본섭 9종에는 공통 효과가 적용됩니다. 후보 49종의 이름과 공통·개별 효과는 모두 검토 중이며 아직 본섭에 적용되지 않았습니다.</p></div>
+<div class="ds-tools"><input id="ds-query" type="search" aria-label="인형 검색" placeholder="인형 이름, 외형 번호, 효과 검색"><select id="ds-grade" aria-label="인형 등급"><option value="">전체 등급</option><option>일반</option><option>레어</option><option>슈퍼레어</option></select><select id="ds-status" aria-label="적용 상태"><option value="">전체 상태</option><option>본섭</option><option>후보</option></select><output id="ds-count" aria-live="polite">58종</output></div>
+<div class="ds-list" tabindex="0" aria-label="마법인형 능력치 목록"><table aria-labelledby="doll-title"><thead><tr><th>인형 · 번호</th><th>등급 · 상태</th><th>개별 추가 효과</th></tr></thead><tbody>
+<tr data-id="6100" data-status="본섭" data-grade="일반"><td><span style="background-image:url('dolls/doll_6100.png')"></span><b>버그베어</b><small>#6100</small></td><td><em data-rank="일반">일반</em><small>본섭</small></td><td>자연 회복 시 HP +20 · 무게 제한 무시</td></tr>
+<tr data-id="5919" data-status="본섭" data-grade="일반"><td><span style="background-image:url('dolls/doll_5919.png')"></span><b>서큐버스</b><small>#5919</small></td><td><em data-rank="일반">일반</em><small>본섭</small></td><td>60초마다 MP 15 회복</td></tr>
+<tr data-id="6096" data-status="본섭" data-grade="일반"><td><span style="background-image:url('dolls/doll_6096.png')"></span><b>늑대인간</b><small>#6096</small></td><td><em data-rank="일반">일반</em><small>본섭</small></td><td>근거리 공격 시 3% 확률 추가 피해 15</td></tr>
+<tr data-id="6443" data-status="본섭" data-grade="일반"><td><span style="background-image:url('dolls/doll_6443.png')"></span><b>장로</b><small>#6443</small></td><td><em data-rank="일반">일반</em><small>본섭</small></td><td>60초마다 MP 15 회복</td></tr>
+<tr data-id="6449" data-status="본섭" data-grade="일반"><td><span style="background-image:url('dolls/doll_6449.png')"></span><b>크러스트시안</b><small>#6449</small></td><td><em data-rank="일반">일반</em><small>본섭</small></td><td>근거리 공격 시 3% 확률 추가 피해 15</td></tr>
+<tr data-id="6452" data-status="본섭" data-grade="일반"><td><span style="background-image:url('dolls/doll_6452.png')"></span><b>스톤 골렘</b><small>#6452</small></td><td><em data-rank="일반">일반</em><small>본섭</small></td><td>물리 피격 시 4% 확률 피해 15 감소</td></tr>
+<tr data-id="6480" data-status="본섭" data-grade="일반"><td><span style="background-image:url('dolls/doll_6480.png')"></span><b>설인</b><small>#6480</small></td><td><em data-rank="일반">일반</em><small>본섭</small></td><td>AC -3 · 물 속성 저항 +7</td></tr>
+<tr data-id="7050" data-status="본섭" data-grade="일반"><td><span style="background-image:url('dolls/doll_7050.png')"></span><b>허수아비</b><small>#7050</small></td><td><em data-rank="일반">일반</em><small>본섭</small></td><td>근거리·원거리 명중 +2</td></tr>
+<tr data-id="7047" data-status="본섭" data-grade="일반"><td><span style="background-image:url('dolls/doll_7047.png')"></span><b>코카트리스</b><small>#7047</small></td><td><em data-rank="일반">일반</em><small>본섭</small></td><td>원거리 명중 +1 · 원거리 피해 +1</td></tr>
+<tr data-id="12628" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_12628.png')"></span><b>파푸리온</b><small>#12628</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>SP +2 · 60초마다 MP 20 회복 · 물 속성 저항 +20</td></tr>
+<tr data-id="12624" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_12624.png')"></span><b>발라카스</b><small>#12624</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>근거리 피해 +4 · 근거리 명중 +3 · 불 속성 저항 +20</td></tr>
+<tr data-id="12604" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_12604.png')"></span><b>안타라스</b><small>#12604</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>물리 피해 감소 +3 · AC -4 · 땅 속성 저항 +20</td></tr>
+<tr data-id="12620" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_12620.png')"></span><b>린드비오르</b><small>#12620</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>원거리 피해 +4 · 원거리 명중 +3 · 바람 속성 저항 +20</td></tr>
+<tr data-id="12641" data-status="후보" data-grade="레어"><td><span style="background-image:url('dolls/doll_12641.png')"></span><b>흑장로</b><small>#12641</small></td><td><em data-rank="레어">레어</em><small>후보</small></td><td>원거리 회피 +4 · AC -3</td></tr>
+<tr data-id="13520" data-status="후보" data-grade="레어"><td><span style="background-image:url('dolls/doll_13520.png')"></span><b>데스나이트</b><small>#13520</small></td><td><em data-rank="레어">레어</em><small>후보</small></td><td>근거리 피해 +2 · 근거리 명중 +3</td></tr>
+<tr data-id="13524" data-status="후보" data-grade="레어"><td><span style="background-image:url('dolls/doll_13524.png')"></span><b>시어</b><small>#13524</small></td><td><em data-rank="레어">레어</em><small>후보</small></td><td>마법 명중 +3 · MR +10</td></tr>
+<tr data-id="13573" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_13573.png')"></span><b>라바골렘</b><small>#13573</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>물리 피격 시 4% 확률 피해 12 감소 · 불 속성 저항 +5</td></tr>
+<tr data-id="13577" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_13577.png')"></span><b>아이스골렘</b><small>#13577</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>AC -2 · 물 속성 저항 +10</td></tr>
+<tr data-id="14460" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_14460.png')"></span><b>구미호</b><small>#14460</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>60초마다 HP 40 · MP 8 회복</td></tr>
+<tr data-id="20121" data-status="후보" data-grade="레어"><td><span style="background-image:url('dolls/doll_20121.png')"></span><b>제니스퀸</b><small>#20121</small></td><td><em data-rank="레어">레어</em><small>후보</small></td><td>원거리 피해 +2 · 원거리 명중 +2</td></tr>
+<tr data-id="21224" data-status="후보" data-grade="레어"><td><span style="background-image:url('dolls/doll_21224.png')"></span><b>스피리드</b><small>#21224</small></td><td><em data-rank="레어">레어</em><small>후보</small></td><td>최대 HP +80 · 자연 회복 시 HP +25</td></tr>
+<tr data-id="21236" data-status="후보" data-grade="레어"><td><span style="background-image:url('dolls/doll_21236.png')"></span><b>바포메트</b><small>#21236</small></td><td><em data-rank="레어">레어</em><small>후보</small></td><td>근거리 피해 +2 · 근거리 치명타 확률 +2%p</td></tr>
+<tr data-id="21246" data-status="후보" data-grade="레어"><td><span style="background-image:url('dolls/doll_21246.png')"></span><b>커츠</b><small>#21246</small></td><td><em data-rank="레어">레어</em><small>후보</small></td><td>물리 피해 감소 +2 · AC -2</td></tr>
+<tr data-id="21253" data-status="후보" data-grade="레어"><td><span style="background-image:url('dolls/doll_21253.png')"></span><b>피닉스</b><small>#21253</small></td><td><em data-rank="레어">레어</em><small>후보</small></td><td>SP +1 · 마법 명중 +2 · 불 속성 저항 +15</td></tr>
+<tr data-id="22036" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_22036.png')"></span><b>잭오랜턴</b><small>#22036</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>근거리 명중 +1 · 근거리 적중 시 3% 확률로 HP 15 회복</td></tr>
+<tr data-id="22086" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_22086.png')"></span><b>하피</b><small>#22086</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>MR +5 · 60초마다 MP 8 회복</td></tr>
+<tr data-id="22096" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_22096.png')"></span><b>병정개미</b><small>#22096</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>근거리 공격 시 3% 확률 추가 피해 15</td></tr>
+<tr data-id="13464" data-status="후보" data-grade="레어"><td><span style="background-image:url('dolls/doll_13464.png')"></span><b>데몬</b><small>#13464</small></td><td><em data-rank="레어">레어</em><small>후보</small></td><td>근거리 피해 +2 · 최대 HP +80</td></tr>
+<tr data-id="9377" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9377.png')"></span><b>마법사(여)</b><small>#9377</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>SP +2 · 마법 명중 +3 · 60초마다 MP 18 회복</td></tr>
+<tr data-id="9381" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9381.png')"></span><b>마법사(남)</b><small>#9381</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>SP +2 · 마법 명중 +3 · 60초마다 MP 18 회복</td></tr>
+<tr data-id="9385" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9385.png')"></span><b>용기사(여)</b><small>#9385</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>근거리 피해 +3 · 최대 HP +100 · 자연 회복 시 HP +30</td></tr>
+<tr data-id="9388" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9388.png')"></span><b>용기사(남)</b><small>#9388</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>근거리 피해 +3 · 최대 HP +100 · 자연 회복 시 HP +30</td></tr>
+<tr data-id="9391" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9391.png')"></span><b>다크엘프(남)</b><small>#9391</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>근거리 피해 +3 · 근거리 명중 +3 · 근거리 치명타 확률 +3%p</td></tr>
+<tr data-id="9395" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9395.png')"></span><b>다크엘프(여)</b><small>#9395</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>근거리 피해 +3 · 근거리 명중 +3 · 근거리 치명타 확률 +3%p</td></tr>
+<tr data-id="9398" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9398.png')"></span><b>요정(남)</b><small>#9398</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>원거리 피해 +3 · 원거리 명중 +3 · 60초마다 MP 15 회복</td></tr>
+<tr data-id="9401" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9401.png')"></span><b>요정(여)</b><small>#9401</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>원거리 피해 +3 · 원거리 명중 +3 · 60초마다 MP 15 회복</td></tr>
+<tr data-id="9404" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9404.png')"></span><b>환술사(남)</b><small>#9404</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>키링크 피해 +3 · SP +2 · 60초마다 MP 15 회복</td></tr>
+<tr data-id="9407" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9407.png')"></span><b>환술사(여)</b><small>#9407</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>키링크 피해 +3 · SP +2 · 60초마다 MP 15 회복</td></tr>
+<tr data-id="9411" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9411.png')"></span><b>기사(남)</b><small>#9411</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>AC -5 · 물리 피해 감소 +2 · 최대 HP +100</td></tr>
+<tr data-id="9414" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9414.png')"></span><b>기사(여)</b><small>#9414</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>AC -5 · 물리 피해 감소 +2 · 최대 HP +100</td></tr>
+<tr data-id="9635" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9635.png')"></span><b>왕자</b><small>#9635</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>최대 HP +120 · 근거리 명중 +3 · 60초마다 MP 20 회복</td></tr>
+<tr data-id="9638" data-status="후보" data-grade="슈퍼레어"><td><span style="background-image:url('dolls/doll_9638.png')"></span><b>공주</b><small>#9638</small></td><td><em data-rank="슈퍼레어">슈퍼레어</em><small>후보</small></td><td>최대 HP +120 · 근거리 명중 +3 · 60초마다 MP 20 회복</td></tr>
+<tr data-id="8539" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8539.png')"></span><b>자이언트</b><small>#8539</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>최대 HP +50 · 근거리 명중 +1</td></tr>
+<tr data-id="8542" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8542.png')"></span><b>자이언트</b><small>#8542</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>최대 HP +30 · 근거리 피해 +1</td></tr>
+<tr data-id="8545" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8545.png')"></span><b>자이언트</b><small>#8545</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>최대 HP +40 · AC -2</td></tr>
+<tr data-id="6483" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_6483.png')"></span><b>라미아</b><small>#6483</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>마법 명중 +1 · 60초마다 MP 7 회복</td></tr>
+<tr data-id="7053" data-status="후보" data-grade="레어"><td><span style="background-image:url('dolls/doll_7053.png')"></span><b>리치</b><small>#7053</small></td><td><em data-rank="레어">레어</em><small>후보</small></td><td>SP +1 · 60초마다 MP 18 회복</td></tr>
+<tr data-id="8549" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8549.png')"></span><b>사이클롭스</b><small>#8549</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>근거리 명중 +3</td></tr>
+<tr data-id="8600" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8600.png')"></span><b>사이클롭스</b><small>#8600</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>근거리 피해 +1 · 땅 속성 저항 +7</td></tr>
+<tr data-id="8602" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8602.png')"></span><b>사이클롭스</b><small>#8602</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>근거리 공격 시 2% 확률 추가 피해 22</td></tr>
+<tr data-id="8741" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8741.png')"></span><b>에틴</b><small>#8741</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>AC -2 · 최대 HP +30</td></tr>
+<tr data-id="8743" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8743.png')"></span><b>에틴</b><small>#8743</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>AC -3 · 땅 속성 저항 +7</td></tr>
+<tr data-id="8744" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8744.png')"></span><b>에틴</b><small>#8744</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>근거리 피해 +1 · 60초마다 HP 40 회복</td></tr>
+<tr data-id="6477" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_6477.png')"></span><b>씨댄서</b><small>#6477</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>원거리 명중 +1 · 60초마다 MP 8 회복</td></tr>
+<tr data-id="8650" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8650.png')"></span><b>인어</b><small>#8650</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>물 속성 저항 +10 · 60초마다 MP 8 회복</td></tr>
+<tr data-id="8653" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8653.png')"></span><b>인어</b><small>#8653</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>최대 MP +30 · 60초마다 MP 10 회복</td></tr>
+<tr data-id="8656" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_8656.png')"></span><b>인어</b><small>#8656</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>치유 마법 회복량 +3% · 최대 MP +20</td></tr>
+<tr data-id="7257" data-status="후보" data-grade="일반"><td><span style="background-image:url('dolls/doll_7257.png')"></span><b>스파토이</b><small>#7257</small></td><td><em data-rank="일반">일반</em><small>후보</small></td><td>근거리 피해 +1 · 스턴 내성 +5</td></tr>
 </tbody></table></div>
 <script>
 (()=>{
- const q=document.getElementById('ds-query'),f=document.getElementById('ds-status'),out=document.getElementById('ds-count'),box=document.querySelector('#dolls .ds-list');
- function filter(){let n=0;const term=q.value.trim().toLowerCase();for(const row of box.querySelectorAll('tbody tr')){row.hidden=!!((f.value&&row.dataset.status!==f.value)||!row.textContent.toLowerCase().includes(term));if(!row.hidden)n++}out.textContent=n?n+'종':'검색 결과 없음';box.scrollTop=0}
- q.addEventListener('input',filter);f.addEventListener('change',filter)
+ const grade=document.getElementById("ds-grade"),q=document.getElementById('ds-query'),f=document.getElementById('ds-status'),out=document.getElementById('ds-count'),box=document.querySelector('#dolls .ds-list');
+ function filter(){let n=0;const term=q.value.trim().toLowerCase();for(const row of box.querySelectorAll('tbody tr')){row.hidden=!!((grade.value&&row.dataset.grade!==grade.value)||(f.value&&row.dataset.status!==f.value)||!row.textContent.toLowerCase().includes(term));if(!row.hidden)n++}out.textContent=n?n+'종':'검색 결과 없음';box.scrollTop=0}
+ grade.addEventListener("change",filter);q.addEventListener('input',filter);f.addEventListener('change',filter)
 })();
 </script>
 <h2 class="d-next">본섭 인형<small>9종</small></h2>
@@ -509,77 +512,77 @@ a.buyback-label{color:var(--gold)}
 <p>소환 중에는 <b>최대 HP +30 · 최대 MP +30 · MR +10</b>과 아래 인형별 효과가 함께 적용됩니다.</p>
 <details><summary>자동 수집 범위와 조건</summary><p>1.5초마다 주인 시야 안에서 주인과 인형 양쪽으로부터 각각 20칸 이내에 있는 물품을 찾습니다. 인형이 물품까지 걸어가 주워 오면 채팅으로 알려 줍니다. 다른 사람의 물품과 가방 칸을 초과하는 물품은 줍지 않습니다. 주인이 투명해지면 수집을 멈추고 투명이 풀리면 다시 시작합니다.</p></details></div>
 <div class="d-grid">
-<article><img src='dolls/doll_6100.png' alt='' width='100' height='96'><div><h3>버그베어</h3><p>자연 회복 시 HP +20 · 무게 제한 무시</p><small>아르카 주머니 15.5%</small></div></article>
-<article><img src='dolls/doll_5919.png' alt='' width='100' height='96'><div><h3>서큐버스</h3><p>60초마다 MP 15 회복</p><small>아르카 주머니 15.5%</small></div></article>
-<article><img src='dolls/doll_6096.png' alt='' width='100' height='96'><div><h3>늑대인간</h3><p>근거리 공격 시 3% 확률 추가 피해 15</p><small>아르카 주머니 15.5%</small></div></article>
-<article><img src='dolls/doll_6443.png' alt='' width='100' height='96'><div><h3>장로</h3><p>60초마다 MP 15 회복</p><small>아르카 주머니 15.5%</small></div></article>
-<article><img src='dolls/doll_6449.png' alt='' width='100' height='96'><div><h3>크러스트시안</h3><p>근거리 공격 시 3% 확률 추가 피해 15</p><small>아르카 주머니 15.5%</small></div></article>
-<article><img src='dolls/doll_6452.png' alt='' width='100' height='96'><div><h3>스톤 골렘</h3><p>물리 피격 시 4% 확률 피해 15 감소</p><small>아르카 주머니 15.5%</small></div></article>
-<article><img src='dolls/doll_6480.png' alt='' width='100' height='96'><div><h3>설인</h3><p>AC -3 · 물 속성 저항 +7</p><small>아르카 주머니 3.5%</small></div></article>
-<article><img src='dolls/doll_7050.png' alt='' width='100' height='96'><div><h3>허수아비</h3><p>근거리·원거리 명중 +2</p><small>아르카 주머니 미포함</small></div></article>
-<article><img src='dolls/doll_7047.png' alt='' width='100' height='96'><div><h3>코카트리스</h3><p>원거리 명중 +1 · 원거리 피해 +1</p><small>아르카 주머니 3.5%</small></div></article>
+<article><img src='dolls/doll_6100.png' alt='' width='100' height='96'><div><h3>버그베어 <em data-rank='일반'>일반</em></h3><p>자연 회복 시 HP +20 · 무게 제한 무시</p><small>아르카 주머니 15.5%</small></div></article>
+<article><img src='dolls/doll_5919.png' alt='' width='100' height='96'><div><h3>서큐버스 <em data-rank='일반'>일반</em></h3><p>60초마다 MP 15 회복</p><small>아르카 주머니 15.5%</small></div></article>
+<article><img src='dolls/doll_6096.png' alt='' width='100' height='96'><div><h3>늑대인간 <em data-rank='일반'>일반</em></h3><p>근거리 공격 시 3% 확률 추가 피해 15</p><small>아르카 주머니 15.5%</small></div></article>
+<article><img src='dolls/doll_6443.png' alt='' width='100' height='96'><div><h3>장로 <em data-rank='일반'>일반</em></h3><p>60초마다 MP 15 회복</p><small>아르카 주머니 15.5%</small></div></article>
+<article><img src='dolls/doll_6449.png' alt='' width='100' height='96'><div><h3>크러스트시안 <em data-rank='일반'>일반</em></h3><p>근거리 공격 시 3% 확률 추가 피해 15</p><small>아르카 주머니 15.5%</small></div></article>
+<article><img src='dolls/doll_6452.png' alt='' width='100' height='96'><div><h3>스톤 골렘 <em data-rank='일반'>일반</em></h3><p>물리 피격 시 4% 확률 피해 15 감소</p><small>아르카 주머니 15.5%</small></div></article>
+<article><img src='dolls/doll_6480.png' alt='' width='100' height='96'><div><h3>설인 <em data-rank='일반'>일반</em></h3><p>AC -3 · 물 속성 저항 +7</p><small>아르카 주머니 3.5%</small></div></article>
+<article><img src='dolls/doll_7050.png' alt='' width='100' height='96'><div><h3>허수아비 <em data-rank='일반'>일반</em></h3><p>근거리·원거리 명중 +2</p><small>아르카 주머니 미포함</small></div></article>
+<article><img src='dolls/doll_7047.png' alt='' width='100' height='96'><div><h3>코카트리스 <em data-rank='일반'>일반</em></h3><p>원거리 명중 +1 · 원거리 피해 +1</p><small>아르카 주머니 3.5%</small></div></article>
 </div>
 <div class="d-next" id="extra-dolls"><h2>신규 인형 후보<small>19종</small></h2>
 <div class="d-info"><p><b>본섭 적용 전</b> · 아래 후보 49종의 이름과 효과는 검토 중입니다.</p>
 <p>공통 추천 효과는 <b>아이템 자동 줍기 · 최대 HP +30 · 최대 MP +30 · MR +10</b>입니다. 각 카드에는 공통 효과에 더해지는 능력치만 표시합니다.</p></div></div>
 <div class="d-picks" id="named-gallery">
-<article data-gfx='12628'><img src='dolls/doll_12628.png' width='100' height='96' alt=''><div><small>#12628 · 마법</small><h3>파푸리온</h3><p>SP +1 &#183; 물 속성 저항 +10</p></div></article>
-<article data-gfx='12624'><img src='dolls/doll_12624.png' width='100' height='96' alt=''><div><small>#12624 · 근거리</small><h3>발라카스</h3><p>근거리 피해 +2 &#183; 불 속성 저항 +10</p></div></article>
-<article data-gfx='12604'><img src='dolls/doll_12604.png' width='100' height='96' alt=''><div><small>#12604 · 방어</small><h3>안타라스</h3><p>물리 피해 감소 +1 &#183; 땅 속성 저항 +10</p></div></article>
-<article data-gfx='12620'><img src='dolls/doll_12620.png' width='100' height='96' alt=''><div><small>#12620 · 원거리</small><h3>린드비오르</h3><p>원거리 명중 +2 &#183; 바람 속성 저항 +10</p></div></article>
-<article data-gfx='12641'><img src='dolls/doll_12641.png' width='100' height='96' alt=''><div><small>#12641 · 회피</small><h3>흑장로</h3><p>원거리 회피 +2 &#183; AC -1</p></div></article>
-<article data-gfx='13520'><img src='dolls/doll_13520.png' width='100' height='96' alt=''><div><small>#13520 · 근거리</small><h3>데스나이트</h3><p>근거리 명중 +2 &#183; AC -1</p></div></article>
-<article data-gfx='13524'><img src='dolls/doll_13524.png' width='100' height='96' alt=''><div><small>#13524 · 마법</small><h3>시어</h3><p>마법 명중 +1 &#183; 추가 MR +5</p></div></article>
-<article data-gfx='13573'><img src='dolls/doll_13573.png' width='100' height='96' alt=''><div><small>#13573 · 방어</small><h3>용암골렘</h3><p>물리 피해 감소 +1 &#183; 추가 HP +40</p></div></article>
-<article data-gfx='13577'><img src='dolls/doll_13577.png' width='100' height='96' alt=''><div><small>#13577 · 방어</small><h3>아이스골렘</h3><p>AC -2 &#183; 물 속성 저항 +15</p></div></article>
-<article data-gfx='14460'><img src='dolls/doll_14460.png' width='100' height='96' alt=''><div><small>#14460 · 회복</small><h3>구미호</h3><p>60초마다 HP 40 &#183; MP 8 회복</p></div></article>
-<article data-gfx='20121'><img src='dolls/doll_20121.png' width='100' height='96' alt=''><div><small>#20121 · 원거리</small><h3>제니스퀸</h3><p>원거리 피해 +2 &#183; 바람 속성 저항 +10</p></div></article>
-<article data-gfx='21224'><img src='dolls/doll_21224.png' width='100' height='96' alt=''><div><small>#21224 · 회복</small><h3>스피리드</h3><p>추가 HP +40 &#183; 60초마다 HP 60 회복</p></div></article>
-<article data-gfx='21236'><img src='dolls/doll_21236.png' width='100' height='96' alt=''><div><small>#21236 · 근거리</small><h3>바포메트</h3><p>근거리 피해 +1 &#183; 근거리 치명타 확률 +1%p</p></div></article>
-<article data-gfx='21246'><img src='dolls/doll_21246.png' width='100' height='96' alt=''><div><small>#21246 · 방어</small><h3>커츠</h3><p>방패 착용 시 물리 피해 감소 +2</p></div></article>
-<article data-gfx='21253'><img src='dolls/doll_21253.png' width='100' height='96' alt=''><div><small>#21253 · 마법</small><h3>피닉스</h3><p>SP +1 &#183; 불 속성 저항 +10</p></div></article>
-<article data-gfx='22036'><img src='dolls/doll_22036.png' width='100' height='96' alt=''><div><small>#22036 · 근거리</small><h3>잭오랜턴</h3><p>근거리 명중 +1 &#183; 공격 적중 시 3% 확률로 HP 15 회복</p></div></article>
-<article data-gfx='22086'><img src='dolls/doll_22086.png' width='100' height='96' alt=''><div><small>#22086 · 마법</small><h3>하피</h3><p>추가 MR +8 &#183; 60초마다 MP 8 회복</p></div></article>
-<article data-gfx='22096'><img src='dolls/doll_22096.png' width='100' height='96' alt=''><div><small>#22096 · 근거리</small><h3>병정개미</h3><p>근거리 적중 시 5% 확률로 추가 피해 15 &#183; 근거리 명중 +1</p></div></article>
-<article data-gfx='13464'><img src='dolls/doll_13464.png' width='100' height='96' alt=''><div><small>#13464 · 근거리</small><h3>데몬</h3><p>근거리 피해 +2 &#183; 추가 HP +30</p></div></article>
+<article data-gfx='12628'><img src='dolls/doll_12628.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #12628 · 마법</small><h3>파푸리온</h3><p>SP +2 &#183; 60초마다 MP 20 회복 &#183; 물 속성 저항 +20</p></div></article>
+<article data-gfx='12624'><img src='dolls/doll_12624.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #12624 · 근거리</small><h3>발라카스</h3><p>근거리 피해 +4 &#183; 근거리 명중 +3 &#183; 불 속성 저항 +20</p></div></article>
+<article data-gfx='12604'><img src='dolls/doll_12604.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #12604 · 방어</small><h3>안타라스</h3><p>물리 피해 감소 +3 &#183; AC -4 &#183; 땅 속성 저항 +20</p></div></article>
+<article data-gfx='12620'><img src='dolls/doll_12620.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #12620 · 원거리</small><h3>린드비오르</h3><p>원거리 피해 +4 &#183; 원거리 명중 +3 &#183; 바람 속성 저항 +20</p></div></article>
+<article data-gfx='12641'><img src='dolls/doll_12641.png' width='100' height='96' alt=''><div><small><em data-rank='레어'>레어</em> #12641 · 회피</small><h3>흑장로</h3><p>원거리 회피 +4 &#183; AC -3</p></div></article>
+<article data-gfx='13520'><img src='dolls/doll_13520.png' width='100' height='96' alt=''><div><small><em data-rank='레어'>레어</em> #13520 · 근거리</small><h3>데스나이트</h3><p>근거리 피해 +2 &#183; 근거리 명중 +3</p></div></article>
+<article data-gfx='13524'><img src='dolls/doll_13524.png' width='100' height='96' alt=''><div><small><em data-rank='레어'>레어</em> #13524 · 마법</small><h3>시어</h3><p>마법 명중 +3 &#183; MR +10</p></div></article>
+<article data-gfx='13573'><img src='dolls/doll_13573.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #13573 · 방어</small><h3>라바골렘</h3><p>물리 피격 시 4% 확률 피해 12 감소 &#183; 불 속성 저항 +5</p></div></article>
+<article data-gfx='13577'><img src='dolls/doll_13577.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #13577 · 방어</small><h3>아이스골렘</h3><p>AC -2 &#183; 물 속성 저항 +10</p></div></article>
+<article data-gfx='14460'><img src='dolls/doll_14460.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #14460 · 회복</small><h3>구미호</h3><p>60초마다 HP 40 &#183; MP 8 회복</p></div></article>
+<article data-gfx='20121'><img src='dolls/doll_20121.png' width='100' height='96' alt=''><div><small><em data-rank='레어'>레어</em> #20121 · 원거리</small><h3>제니스퀸</h3><p>원거리 피해 +2 &#183; 원거리 명중 +2</p></div></article>
+<article data-gfx='21224'><img src='dolls/doll_21224.png' width='100' height='96' alt=''><div><small><em data-rank='레어'>레어</em> #21224 · 회복</small><h3>스피리드</h3><p>최대 HP +80 &#183; 자연 회복 시 HP +25</p></div></article>
+<article data-gfx='21236'><img src='dolls/doll_21236.png' width='100' height='96' alt=''><div><small><em data-rank='레어'>레어</em> #21236 · 근거리</small><h3>바포메트</h3><p>근거리 피해 +2 &#183; 근거리 치명타 확률 +2%p</p></div></article>
+<article data-gfx='21246'><img src='dolls/doll_21246.png' width='100' height='96' alt=''><div><small><em data-rank='레어'>레어</em> #21246 · 방어</small><h3>커츠</h3><p>물리 피해 감소 +2 &#183; AC -2</p></div></article>
+<article data-gfx='21253'><img src='dolls/doll_21253.png' width='100' height='96' alt=''><div><small><em data-rank='레어'>레어</em> #21253 · 마법</small><h3>피닉스</h3><p>SP +1 &#183; 마법 명중 +2 &#183; 불 속성 저항 +15</p></div></article>
+<article data-gfx='22036'><img src='dolls/doll_22036.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #22036 · 근거리</small><h3>잭오랜턴</h3><p>근거리 명중 +1 &#183; 근거리 적중 시 3% 확률로 HP 15 회복</p></div></article>
+<article data-gfx='22086'><img src='dolls/doll_22086.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #22086 · 마법</small><h3>하피</h3><p>MR +5 &#183; 60초마다 MP 8 회복</p></div></article>
+<article data-gfx='22096'><img src='dolls/doll_22096.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #22096 · 근거리</small><h3>병정개미</h3><p>근거리 공격 시 3% 확률 추가 피해 15</p></div></article>
+<article data-gfx='13464'><img src='dolls/doll_13464.png' width='100' height='96' alt=''><div><small><em data-rank='레어'>레어</em> #13464 · 근거리</small><h3>데몬</h3><p>근거리 피해 +2 &#183; 최대 HP +80</p></div></article>
 </div>
 <div class="d-next" id="tested-dolls"><h2>캐릭터 인형 후보<small>14종</small></h2>
 <p>같은 클래스의 남녀 인형은 외형만 다르고 추천 효과는 같습니다.</p></div>
 <div class="d-picks" id="class-gallery">
-<article data-gfx='9377'><img src='dolls/doll_9377.png' width='100' height='96' alt=''><div><small>#9377</small><h3>마법사(여)</h3><p>SP +1 &#183; 60초마다 MP 6 회복</p></div></article>
-<article data-gfx='9381'><img src='dolls/doll_9381.png' width='100' height='96' alt=''><div><small>#9381</small><h3>마법사(남)</h3><p>SP +1 &#183; 60초마다 MP 6 회복</p></div></article>
-<article data-gfx='9385'><img src='dolls/doll_9385.png' width='100' height='96' alt=''><div><small>#9385</small><h3>용기사(여)</h3><p>근거리 피해 +1 &#183; 60초마다 HP 60 회복</p></div></article>
-<article data-gfx='9388'><img src='dolls/doll_9388.png' width='100' height='96' alt=''><div><small>#9388</small><h3>용기사(남)</h3><p>근거리 피해 +1 &#183; 60초마다 HP 60 회복</p></div></article>
-<article data-gfx='9391'><img src='dolls/doll_9391.png' width='100' height='96' alt=''><div><small>#9391</small><h3>다크엘프(남)</h3><p>근거리 명중 +2 &#183; 근거리 피해 +1</p></div></article>
-<article data-gfx='9395'><img src='dolls/doll_9395.png' width='100' height='96' alt=''><div><small>#9395</small><h3>다크엘프(여)</h3><p>근거리 명중 +2 &#183; 근거리 피해 +1</p></div></article>
-<article data-gfx='9398'><img src='dolls/doll_9398.png' width='100' height='96' alt=''><div><small>#9398</small><h3>요정(남)</h3><p>원거리 명중 +2 &#183; 원거리 피해 +1</p></div></article>
-<article data-gfx='9401'><img src='dolls/doll_9401.png' width='100' height='96' alt=''><div><small>#9401</small><h3>요정(여)</h3><p>원거리 명중 +2 &#183; 원거리 피해 +1</p></div></article>
-<article data-gfx='9404'><img src='dolls/doll_9404.png' width='100' height='96' alt=''><div><small>#9404</small><h3>환술사(남)</h3><p>키링크 피해 +1 &#183; 60초마다 MP 8 회복</p></div></article>
-<article data-gfx='9407'><img src='dolls/doll_9407.png' width='100' height='96' alt=''><div><small>#9407</small><h3>환술사(여)</h3><p>키링크 피해 +1 &#183; 60초마다 MP 8 회복</p></div></article>
-<article data-gfx='9411'><img src='dolls/doll_9411.png' width='100' height='96' alt=''><div><small>#9411</small><h3>기사(남)</h3><p>AC -2 &#183; 물리 피해 감소 +1</p></div></article>
-<article data-gfx='9414'><img src='dolls/doll_9414.png' width='100' height='96' alt=''><div><small>#9414</small><h3>기사(여)</h3><p>AC -2 &#183; 물리 피해 감소 +1</p></div></article>
-<article data-gfx='9635'><img src='dolls/doll_9635.png' width='100' height='96' alt=''><div><small>#9635</small><h3>왕자</h3><p>최대 HP +50 &#183; 60초마다 MP 10 회복</p></div></article>
-<article data-gfx='9638'><img src='dolls/doll_9638.png' width='100' height='96' alt=''><div><small>#9638</small><h3>공주</h3><p>최대 HP +50 &#183; 60초마다 MP 10 회복</p></div></article>
+<article data-gfx='9377'><img src='dolls/doll_9377.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9377</small><h3>마법사(여)</h3><p>SP +2 &#183; 마법 명중 +3 &#183; 60초마다 MP 18 회복</p></div></article>
+<article data-gfx='9381'><img src='dolls/doll_9381.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9381</small><h3>마법사(남)</h3><p>SP +2 &#183; 마법 명중 +3 &#183; 60초마다 MP 18 회복</p></div></article>
+<article data-gfx='9385'><img src='dolls/doll_9385.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9385</small><h3>용기사(여)</h3><p>근거리 피해 +3 &#183; 최대 HP +100 &#183; 자연 회복 시 HP +30</p></div></article>
+<article data-gfx='9388'><img src='dolls/doll_9388.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9388</small><h3>용기사(남)</h3><p>근거리 피해 +3 &#183; 최대 HP +100 &#183; 자연 회복 시 HP +30</p></div></article>
+<article data-gfx='9391'><img src='dolls/doll_9391.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9391</small><h3>다크엘프(남)</h3><p>근거리 피해 +3 &#183; 근거리 명중 +3 &#183; 근거리 치명타 확률 +3%p</p></div></article>
+<article data-gfx='9395'><img src='dolls/doll_9395.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9395</small><h3>다크엘프(여)</h3><p>근거리 피해 +3 &#183; 근거리 명중 +3 &#183; 근거리 치명타 확률 +3%p</p></div></article>
+<article data-gfx='9398'><img src='dolls/doll_9398.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9398</small><h3>요정(남)</h3><p>원거리 피해 +3 &#183; 원거리 명중 +3 &#183; 60초마다 MP 15 회복</p></div></article>
+<article data-gfx='9401'><img src='dolls/doll_9401.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9401</small><h3>요정(여)</h3><p>원거리 피해 +3 &#183; 원거리 명중 +3 &#183; 60초마다 MP 15 회복</p></div></article>
+<article data-gfx='9404'><img src='dolls/doll_9404.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9404</small><h3>환술사(남)</h3><p>키링크 피해 +3 &#183; SP +2 &#183; 60초마다 MP 15 회복</p></div></article>
+<article data-gfx='9407'><img src='dolls/doll_9407.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9407</small><h3>환술사(여)</h3><p>키링크 피해 +3 &#183; SP +2 &#183; 60초마다 MP 15 회복</p></div></article>
+<article data-gfx='9411'><img src='dolls/doll_9411.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9411</small><h3>기사(남)</h3><p>AC -5 &#183; 물리 피해 감소 +2 &#183; 최대 HP +100</p></div></article>
+<article data-gfx='9414'><img src='dolls/doll_9414.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9414</small><h3>기사(여)</h3><p>AC -5 &#183; 물리 피해 감소 +2 &#183; 최대 HP +100</p></div></article>
+<article data-gfx='9635'><img src='dolls/doll_9635.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9635</small><h3>왕자</h3><p>최대 HP +120 &#183; 근거리 명중 +3 &#183; 60초마다 MP 20 회복</p></div></article>
+<article data-gfx='9638'><img src='dolls/doll_9638.png' width='100' height='96' alt=''><div><small><em data-rank='슈퍼레어'>슈퍼레어</em> #9638</small><h3>공주</h3><p>최대 HP +120 &#183; 근거리 명중 +3 &#183; 60초마다 MP 20 회복</p></div></article>
 </div>
 <div class="d-next" id="waiting-dolls"><h2>몬스터 인형 후보<small>16종</small></h2>
 <p>같은 이름의 인형은 외형 번호로 구분합니다.</p></div>
 <div class="d-picks" id="waiting-gallery">
-<article data-gfx='8539'><img src='dolls/doll_8539.png' width='100' height='96' alt=''><div><small>#8539</small><h3>자이언트</h3><p>최대 HP +60 &#183; 근거리 명중 +1</p></div></article>
-<article data-gfx='8542'><img src='dolls/doll_8542.png' width='100' height='96' alt=''><div><small>#8542</small><h3>자이언트</h3><p>최대 HP +40 &#183; 근거리 피해 +1</p></div></article>
-<article data-gfx='8545'><img src='dolls/doll_8545.png' width='100' height='96' alt=''><div><small>#8545</small><h3>자이언트</h3><p>최대 HP +30 &#183; 물리 피해 감소 +1</p></div></article>
-<article data-gfx='6483'><img src='dolls/doll_6483.png' width='100' height='96' alt=''><div><small>#6483</small><h3>라미아</h3><p>마법 명중 +1 &#183; 60초마다 MP 6 회복</p></div></article>
-<article data-gfx='7053'><img src='dolls/doll_7053.png' width='100' height='96' alt=''><div><small>#7053</small><h3>리치</h3><p>SP +1 &#183; 최대 MP +40</p></div></article>
-<article data-gfx='8549'><img src='dolls/doll_8549.png' width='100' height='96' alt=''><div><small>#8549</small><h3>사이클롭스</h3><p>근거리 명중 +3</p></div></article>
-<article data-gfx='8600'><img src='dolls/doll_8600.png' width='100' height='96' alt=''><div><small>#8600</small><h3>사이클롭스</h3><p>근거리 피해 +2 &#183; 땅 속성 저항 +10</p></div></article>
-<article data-gfx='8602'><img src='dolls/doll_8602.png' width='100' height='96' alt=''><div><small>#8602</small><h3>사이클롭스</h3><p>근거리 적중 시 5% 확률로 추가 피해 20</p></div></article>
-<article data-gfx='8741'><img src='dolls/doll_8741.png' width='100' height='96' alt=''><div><small>#8741</small><h3>에틴</h3><p>AC -2 &#183; 최대 HP +30</p></div></article>
-<article data-gfx='8743'><img src='dolls/doll_8743.png' width='100' height='96' alt=''><div><small>#8743</small><h3>에틴</h3><p>물리 피해 감소 +1 &#183; 땅 속성 저항 +10</p></div></article>
-<article data-gfx='8744'><img src='dolls/doll_8744.png' width='100' height='96' alt=''><div><small>#8744</small><h3>에틴</h3><p>근거리 피해 +1 &#183; 60초마다 HP 50 회복</p></div></article>
-<article data-gfx='6477'><img src='dolls/doll_6477.png' width='100' height='96' alt=''><div><small>#6477</small><h3>씨댄서</h3><p>원거리 명중 +1 &#183; 60초마다 MP 8 회복</p></div></article>
-<article data-gfx='8650'><img src='dolls/doll_8650.png' width='100' height='96' alt=''><div><small>#8650</small><h3>인어</h3><p>물 속성 저항 +15 &#183; 60초마다 MP 8 회복</p></div></article>
-<article data-gfx='8653'><img src='dolls/doll_8653.png' width='100' height='96' alt=''><div><small>#8653</small><h3>인어</h3><p>최대 MP +40 &#183; 60초마다 MP 10 회복</p></div></article>
-<article data-gfx='8656'><img src='dolls/doll_8656.png' width='100' height='96' alt=''><div><small>#8656</small><h3>인어</h3><p>치유 마법 회복량 +5% &#183; 최대 MP +30</p></div></article>
-<article data-gfx='7257'><img src='dolls/doll_7257.png' width='100' height='96' alt=''><div><small>#7257 · 근거리</small><h3>스파토이</h3><p>근거리 피해 +2 &#183; 스턴 내성 +10</p></div></article>
+<article data-gfx='8539'><img src='dolls/doll_8539.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8539</small><h3>자이언트</h3><p>최대 HP +50 &#183; 근거리 명중 +1</p></div></article>
+<article data-gfx='8542'><img src='dolls/doll_8542.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8542</small><h3>자이언트</h3><p>최대 HP +30 &#183; 근거리 피해 +1</p></div></article>
+<article data-gfx='8545'><img src='dolls/doll_8545.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8545</small><h3>자이언트</h3><p>최대 HP +40 &#183; AC -2</p></div></article>
+<article data-gfx='6483'><img src='dolls/doll_6483.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #6483</small><h3>라미아</h3><p>마법 명중 +1 &#183; 60초마다 MP 7 회복</p></div></article>
+<article data-gfx='7053'><img src='dolls/doll_7053.png' width='100' height='96' alt=''><div><small><em data-rank='레어'>레어</em> #7053</small><h3>리치</h3><p>SP +1 &#183; 60초마다 MP 18 회복</p></div></article>
+<article data-gfx='8549'><img src='dolls/doll_8549.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8549</small><h3>사이클롭스</h3><p>근거리 명중 +3</p></div></article>
+<article data-gfx='8600'><img src='dolls/doll_8600.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8600</small><h3>사이클롭스</h3><p>근거리 피해 +1 &#183; 땅 속성 저항 +7</p></div></article>
+<article data-gfx='8602'><img src='dolls/doll_8602.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8602</small><h3>사이클롭스</h3><p>근거리 공격 시 2% 확률 추가 피해 22</p></div></article>
+<article data-gfx='8741'><img src='dolls/doll_8741.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8741</small><h3>에틴</h3><p>AC -2 &#183; 최대 HP +30</p></div></article>
+<article data-gfx='8743'><img src='dolls/doll_8743.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8743</small><h3>에틴</h3><p>AC -3 &#183; 땅 속성 저항 +7</p></div></article>
+<article data-gfx='8744'><img src='dolls/doll_8744.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8744</small><h3>에틴</h3><p>근거리 피해 +1 &#183; 60초마다 HP 40 회복</p></div></article>
+<article data-gfx='6477'><img src='dolls/doll_6477.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #6477</small><h3>씨댄서</h3><p>원거리 명중 +1 &#183; 60초마다 MP 8 회복</p></div></article>
+<article data-gfx='8650'><img src='dolls/doll_8650.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8650</small><h3>인어</h3><p>물 속성 저항 +10 &#183; 60초마다 MP 8 회복</p></div></article>
+<article data-gfx='8653'><img src='dolls/doll_8653.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8653</small><h3>인어</h3><p>최대 MP +30 &#183; 60초마다 MP 10 회복</p></div></article>
+<article data-gfx='8656'><img src='dolls/doll_8656.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #8656</small><h3>인어</h3><p>치유 마법 회복량 +3% &#183; 최대 MP +20</p></div></article>
+<article data-gfx='7257'><img src='dolls/doll_7257.png' width='100' height='96' alt=''><div><small><em data-rank='일반'>일반</em> #7257 · 근거리</small><h3>스파토이</h3><p>근거리 피해 +1 &#183; 스턴 내성 +5</p></div></article>
 </div>
 <div class="d-next" id="more-dolls"><h2>기타 외형<small>79개</small></h2>
 <p>후보에 포함되지 않은 외형입니다. 이름이 확인되지 않은 그림은 번호만 표시합니다. 펭귄 #10732와 #10735는 대표 그림이 같습니다.</p></div>
