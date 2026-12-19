@@ -702,7 +702,7 @@ a.buyback-label{color:var(--gold)}
 <details class="d-missing"><summary>개별 그림을 찾지 못한 외형 14개</summary><ul><li data-gfx='8543'>자이언트 <small>#8543</small></li><li data-gfx='8544'>자이언트 <small>#8544</small></li><li data-gfx='8546'>자이언트 <small>#8546</small></li><li data-gfx='9684'>노랑 <small>#9684</small></li><li data-gfx='9679'>드레이크 <small>#9679</small></li><li data-gfx='8601'>사이클롭스 <small>#8601</small></li><li data-gfx='8603'>사이클롭스 <small>#8603</small></li><li data-gfx='8697'>사이클롭스 <small>#8697</small></li><li data-gfx='8748'>에틴 <small>#8748</small></li><li data-gfx='8749'>에틴 <small>#8749</small></li><li data-gfx='8750'>에틴 <small>#8750</small></li><li data-gfx='8694'>인어 <small>#8694</small></li><li data-gfx='8695'>인어 <small>#8695</small></li><li data-gfx='8696'>인어 <small>#8696</small></li></ul></details></section>
 <!-- dolls:end -->
 <section id="pets" hidden aria-labelledby="petTitle">
-<h2 id="petTitle">진화펫 기술</h2><p class="pet-guide" data-pet-revision="20261219">본섭 기술 효과를 누르면 크게 볼 수 있습니다. 방향이 있는 기술은 한 방향만 보여 줍니다.</p><div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-trial">50레벨 기술</button><button type="button" aria-controls="pt-native" aria-pressed="false">기본 기술</button></div>
+<h2 id="petTitle">진화펫 기술</h2><p class="pet-guide" data-pet-revision="20261219">본섭 효과를 원본 크기로 표시합니다. 누르면 확대됩니다.</p><div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-trial">50레벨 기술</button><button type="button" aria-controls="pt-native" aria-pressed="false">기본 기술</button></div>
 <div id="pt-trial">
 <div class="pt-head"><h2>진화펫 50레벨 기술</h2><button id="trial-motion" type="button">정지 화면 보기</button></div>
 <details class="petHelp"><summary>전투 규칙과 골드 드래곤 진화 조건</summary><div class="pt-rules"><p>30레벨 이상인 진돗개에게 승자의 열매를 주면 골드 드래곤으로 진화합니다. 아기 진돗개는 먼저 진돗개로 진화시켜 주세요.</p><p><b>본섭 적용</b> 전투 중 조건을 충족하면 자동으로 발동합니다.</p>
@@ -765,6 +765,12 @@ a.buyback-label{color:var(--gold)}
 #pets #petZoom .actual-fx::after{display:none}
 #petZoom p{margin:12px 0 0;color:#f0d29b}
 @media(max-width:550px){#pets #petZoom .actual-fx:has(img+img){flex-direction:column;height:58vh}#pets #petZoom img:not(:only-child){width:95%;height:48%}}
+</style>
+<style id="petNatural">
+#pets figure .actual-fx{height:174px;min-height:174px;background:radial-gradient(ellipse at 50% 55%,#1b2022,#0c0f11)}
+#pets figure .actual-fx img[data-file]{width:auto;height:auto;max-width:95%;max-height:100%;object-fit:scale-down}
+#pets figure .actual-fx img[data-file]:not(:only-child){max-width:47%}
+#pets #petZoom .actual-fx img[data-file]{image-rendering:pixelated}
 </style>
 <dialog id="petZoom" aria-labelledby="petZoomTitle"><header><strong id="petZoomTitle"></strong><button type="button">닫기</button></header><div class="actual-fx"></div><p></p></dialog>
 <script>
