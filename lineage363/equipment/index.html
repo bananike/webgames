@@ -309,6 +309,29 @@ a.buyback-label{color:var(--gold)}
 #pets .pet-guide{font-size:14px;line-height:1.7;color:var(--sub)}
 #pets .pet-guide b{color:var(--mint);margin-right:7px}
 #pets .pt-head{flex-wrap:wrap;gap:8px}
+/* pet50-status */
+#pets .p50-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+#pets .p50-save{display:inline-block;align-self:start;margin-top:auto;padding:9px 0 0;color:var(--gold);font-size:14px;font-weight:bold}
+#pets .p50-example{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:12px;background:var(--panel);padding:12px;min-width:0}
+#pets .p50-label,#pets .p50-wait{display:flex;align-items:center;justify-content:space-between;gap:5px 12px;flex-wrap:wrap}
+#pets .p50-label h3,#pets .p50-wait h3,#pets .p50-live-title{font-size:17px}
+#pets .p50-label span{font-size:13px;color:#c0e6ce;background:#263b30;border-radius:5px;padding:3px 8px;font-weight:bold}
+#pets .p50-preview .p50-label span{color:var(--gold);background:var(--dim-gold)}
+#pets .p50-example figure{margin:9px 0 0}
+#pets .p50-example figcaption{margin-top:7px;color:var(--sub);font-size:14px}
+#pets .p50-example b,#pets .p50-wait span{color:var(--gold)}
+#pets .p50-wait{justify-content:flex-start}
+#pets .p50-wait p{font-size:13px;color:var(--sub)}
+#pets .p50-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;list-style:none;margin:8px 0 22px;padding:1px;border-radius:10px;overflow:hidden;background:var(--border)}
+#pets .p50-jump{display:flex;align-items:center;justify-content:space-between;gap:2px 6px;flex-wrap:wrap;width:100%;height:100%;padding:7px 12px;text-align:left;border:0;border-radius:0;background:var(--panel-deep)}
+#pets .p50-jump span{color:var(--sub);font-size:13px}
+#pets .p50-jump:hover,#pets .p50-jump:focus-visible{background:var(--dim-gold);color:var(--gold);outline-offset:-3px}
+#pets .trial-card{scroll-margin-top:64px}
+#pets .p50-live-title{margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
+@media(max-width:850px){#pets .p50-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){#pets .p50-pair{gap:6px}#pets .p50-example{padding:8px}#pets .p50-label{flex-direction:column;align-items:flex-start}#pets .p50-label h3{font-size:15px}#pets .p50-example figcaption{font-size:13px}#pets .p50-jump{flex-direction:column;align-items:flex-start;justify-content:center;padding:6px 9px}#pets #pet50-status figure .actual-fx{min-height:138px;height:138px}#pets .p50-example .actual-fx::after{font-size:10px;top:3px;right:3px}}
+@media(max-width:345px){#pets .p50-label h3{font-size:14px}}
+
 </style></head>
 <body><main>
 <header class="hero">
@@ -703,9 +726,44 @@ a.buyback-label{color:var(--gold)}
 <details class="d-missing"><summary>개별 그림을 찾지 못한 외형 14개</summary><ul><li data-gfx='8543'>자이언트 <small>#8543</small></li><li data-gfx='8544'>자이언트 <small>#8544</small></li><li data-gfx='8546'>자이언트 <small>#8546</small></li><li data-gfx='9684'>노랑 <small>#9684</small></li><li data-gfx='9679'>드레이크 <small>#9679</small></li><li data-gfx='8601'>사이클롭스 <small>#8601</small></li><li data-gfx='8603'>사이클롭스 <small>#8603</small></li><li data-gfx='8697'>사이클롭스 <small>#8697</small></li><li data-gfx='8748'>에틴 <small>#8748</small></li><li data-gfx='8749'>에틴 <small>#8749</small></li><li data-gfx='8750'>에틴 <small>#8750</small></li><li data-gfx='8694'>인어 <small>#8694</small></li><li data-gfx='8695'>인어 <small>#8695</small></li><li data-gfx='8696'>인어 <small>#8696</small></li></ul></details></section>
 <!-- dolls:end -->
 <section id="pets" hidden aria-labelledby="petTitle">
-<h2 id="petTitle">진화펫 기술</h2><a style="display:block;color:#ffce89;background:#232b25;border:1px solid #78633e;border-radius:9px;padding:12px 15px;margin:10px 0" href="./pet-plan.html">진화펫 17종 · 본섭 효과와 연출 기획서 →</a><p class="pet-guide" data-pet-revision="202612191034">50레벨 기술 17종의 본섭 효과를 정리했습니다. 영상이 있는 6종은 눌러서 확대할 수 있습니다.</p><div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-trial">50레벨 기술</button><button type="button" aria-controls="pt-native" aria-pressed="false">기본 기술</button></div>
+<h2 id="petTitle">진화펫 기술</h2><a style="display:block;color:#ffce89;background:#232b25;border:1px solid #78633e;border-radius:9px;padding:12px 15px;margin:10px 0" href="./pet-plan.html">진화펫 17종 · 본섭 효과와 연출 기획서 →</a><p class="pet-guide" data-pet-revision="202612191034">하이 캣은 기존 연출을 유지합니다. 캥거루의 선버스트는 미리보기이며, 나머지 15종은 지정 대기 중입니다.</p><div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-trial">50레벨 기술</button><button type="button" aria-controls="pt-native" aria-pressed="false">기본 기술</button></div>
 <div id="pt-trial">
-<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="cat-violet" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 0 1 0 0  0 1 0 0 0  0 0 0 1 0"/></filter></defs></svg><div class="pt-head"><h2>진화펫 50레벨 기술</h2><button id="trial-motion" type="button">정지 화면 보기</button></div>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="cat-violet" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 0 1 0 0  0 1 0 0 0  0 0 0 1 0"/></filter></defs></svg><div class="pt-head"><h2>50레벨 펫 17종 · 연출 지정 현황</h2><button id="trial-motion" type="button">정지 화면 보기</button></div>
+<!-- pet50-status:start -->
+<section id="pet50-status" aria-label="50레벨 펫 17종 연출 지정 현황">
+<div class="p50-pair">
+<div class="p50-example" data-pet="하이 캣">
+<div class="p50-label"><h3>하이 캣</h3><span>현행 유지</span></div>
+<figure><div class="actual-fx"><img style="filter:url(#cat-violet)" alt="하이 캣의 보라색 캣 터치" src="pet-fx/13032.webp" data-file="pet-fx/13032"></div><figcaption><b>캣 터치</b> · 현재 보라색 연출을 유지합니다.</figcaption></figure>
+<a class="p50-save" href="pet-fx/13032-violet.gif" download="하이캣-캣터치.gif" aria-label="하이 캣 캣 터치 GIF 저장">GIF 저장 ↓</a>
+</div>
+<div class="p50-example p50-preview" data-pet="불꽃의 캥거루">
+<div class="p50-label"><h3>불꽃의 캥거루</h3><span>미리보기</span></div>
+<figure><div class="actual-fx"><img alt="불꽃의 캥거루에 지정한 선버스트 미리보기" src="pet-fx/1811.gif" data-file="pet-fx/1811" data-animation="gif"></div><figcaption><b>선버스트</b> · 본섭 폭발 펀치에는 현재 파이널 번이 표시됩니다.</figcaption></figure>
+<a class="p50-save" href="pet-fx/1811.gif" download="캥거루-선버스트.gif" aria-label="캥거루 선버스트 GIF 저장">GIF 저장 ↓</a>
+</div>
+</div>
+<div class="p50-wait"><h3>연출 지정 대기 <span>15종</span></h3><p>이름 옆은 현재 기술입니다. 펫을 누르면 본섭 효과를 볼 수 있습니다.</p></div>
+<ul class="p50-list">
+<li><button type="button" class="p50-jump" data-pet="하이 폭스"><strong>하이 폭스</strong><span>파이어볼</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="골드 드래곤"><strong>골드 드래곤</strong><span>파이어 스톰</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="하이 비글"><strong>하이 비글</strong><span>이럽션</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="하이 울프"><strong>하이 울프</strong><span>갑옷 관통</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="하이 세퍼드"><strong>하이 세퍼드</strong><span>가시 갑옷</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="하이 도베르만"><strong>하이 도베르만</strong><span>이중 송곳니</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="하이 허스키"><strong>하이 허스키</strong><span>서리 연타</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="하이 베어"><strong>하이 베어</strong><span>대지 진동</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="하이 콜리"><strong>하이 콜리</strong><span>폭풍의 포효</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="하이 세인트버나드"><strong>하이 세인트버나드</strong><span>심판의 낙뢰</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="하이 래빗"><strong>하이 래빗</strong><span>블리자드</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="하이 라쿤"><strong>하이 라쿤</strong><span>바위창</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="배틀 타이거"><strong>배틀 타이거</strong><span>맹호열조</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="진돗개"><strong>진돗개</strong><span>백랑의 송곳니</span></button></li>
+<li><button type="button" class="p50-jump" data-pet="공포의 판다곰"><strong>공포의 판다곰</strong><span>클리빙 어택</span></button></li>
+</ul>
+</section>
+<h3 class="p50-live-title">본섭 기술과 효과</h3>
+<!-- pet50-status:end -->
 <!--pet-live--><details class="petHelp" data-fx-ver="121914"><summary>본섭 기술 17종 비교 · 효과와 피해량, 재사용 시간</summary><div class="pt-rules"><p>하이 콜리는 주변의 적에게 마법 피해 40을 주고, 하이 라쿤은 한 대상에게 마법 피해 65를 줍니다. 하이 폭스는 파이어볼, 골드 드래곤은 파이어 스톰을 사용합니다.</p><p>피해량은 감면 전 기준입니다. 펫 이름을 누르면 기술별 설명이 열립니다.</p><div style="max-width:100%;overflow:auto" tabindex="0"><style>[data-fx-ver] table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:14px}[data-fx-ver] :is(td,th){padding:9px 12px;border-bottom:1px solid #384039}[data-fx-ver] thead{color:#efd198;background:#171d1a}</style><table aria-label="진화펫 50레벨 기술 비교"><thead><tr><th>진화펫</th><th>기술</th><th>본섭 효과</th><th>피해량 또는 반사율</th><th>재사용</th></tr></thead><tbody><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet11">하이 캣</a></th><td>캣 터치</td><td>칠 터치 1.6배</td><td>마법 60 · 주변 30</td><td> 22초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet1">하이 폭스</a></th><td>파이어볼</td><td>파이어볼</td><td>마법 54 · 주변 27</td><td> 24초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet12">골드 드래곤</a></th><td>파이어 스톰</td><td>파이어 스톰</td><td>마법 66 · 주변 34</td><td> 30초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet6">불꽃의 캥거루</a></th><td>폭발 펀치</td><td>파이널 번</td><td>물리 60 · 주변 36</td><td> 30초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet10">하이 비글</a></th><td>이럽션</td><td>땅의 대정령 · 낙석</td><td>마법 55 / 70</td><td> 24초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet3">하이 울프</a></th><td>갑옷 관통</td><td>더블 브레이크</td><td>물리 45 / 60</td><td> 22초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet5">하이 세퍼드</a></th><td>가시 갑옷</td><td>카운터 배리어</td><td>물리·마법 40% 반사</td><td> 24초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet4">하이 도베르만</a></th><td>이중 송곳니</td><td>쉐도우 팽</td><td>물리 21 × 2</td><td> 16초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet2">하이 허스키</a></th><td>서리 연타</td><td>아이스 대거 적중</td><td>마법 22 × 2 · 적중 후 살아남은 일반 몬스터 3초 둔화</td><td> 20초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet7">하이 베어</a></th><td>대지 진동</td><td>어스 퀘이크</td><td>물리 65 · 주변 32</td><td> 30초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet8">하이 콜리</a></th><td>폭풍의 포효</td><td>토네이도</td><td>마법 40</td><td> 24초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet13">하이 세인트버나드</a></th><td>심판의 낙뢰</td><td>콜 라이트닝</td><td>마법 45 / 65</td><td> 20초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet14">하이 래빗</a></th><td>블리자드</td><td>얼음여왕 · 블리자드</td><td>마법 48 / 78 · 주변 24</td><td> 24초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet9">하이 라쿤</a></th><td>바위창</td><td>스탈락</td><td>마법 65</td><td> 28초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet15">배틀 타이거</a></th><td>맹호열조</td><td>스매시</td><td>마법 60 / 75</td><td> 24초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet16">진돗개</a></th><td>백랑의 송곳니</td><td>가드 브레이크</td><td>마법 58</td><td> 28초</td></tr><tr><th scope="row"><a style="color:#ffdb9c" href="./pet-plan.html?v=121914#pet0">공포의 판다곰</a></th><td>클리빙 어택</td><td>버닝 슬래시</td><td>물리 56 · 주변 28</td><td> 28초</td></tr></tbody></table></div></div></details><!--end-live--><details class="petHelp"><summary>전투 규칙과 골드 드래곤 진화 조건</summary><div class="pt-rules"><p>30레벨 이상인 진돗개에게 승자의 열매를 주면 골드 드래곤으로 진화합니다. 아기 진돗개는 먼저 진돗개로 진화시켜 주세요.</p><p><b>본섭 적용</b> 전투 중 조건을 충족하면 자동으로 발동합니다.</p>
 <p><b>광역 공격</b> 교전 중인 적만 맞습니다.</p>
 <p><b>전투 기준</b> 피해는 감면 전 수치입니다. 보스에게는 피해가 절반이며 둔화가 걸리지 않습니다. 공격 기술은 같은 주인의 펫끼리 6초의 대기 시간을 공유합니다.</p></div></details>
@@ -781,8 +839,8 @@ dlg.querySelector('button').onclick=()=>dlg.close()
 dlg.onclose=()=>stage.replaceChildren()
 dlg.onclick=e=>{if(e.target===dlg)dlg.close()}
 root.querySelectorAll('figure .actual-fx').forEach(box=>{
-const card=box.closest('.trial-card,.native-card'),skill=box.closest('.native-spell')?.querySelector('strong')||card.querySelector('h4')
-const title=card.querySelector('h3').textContent+' · '+skill.textContent
+const card=box.closest('.trial-card,.native-card,.p50-example'),skill=box.closest('.native-spell')?.querySelector('strong')||card.querySelector('h4,figcaption b')
+const title=card.querySelector('h3').textContent+' · '+skill.textContent+(card.classList.contains('p50-preview')?' 미리보기':'')
 box.tabIndex=0;box.setAttribute('role','button');box.setAttribute('aria-label',title+' 효과 확대')
 box.onclick=()=>{
 dlg.querySelector('strong').textContent=title
@@ -826,10 +884,19 @@ function showTrial(){
 }
 trialBtns.forEach(b=>b.onclick=()=>{trialBtns.forEach(o=>o.setAttribute('aria-pressed',String(o===b)));showTrial()});
 trialSearch.oninput=showTrial;
+for(const pick of trial.querySelectorAll('.p50-jump')){
+ pick.onclick=()=>{
+  const card=Array.from(trial.querySelectorAll('.trial-card')).find(c=>c.querySelector('h3').textContent===pick.dataset.pet)
+  if(!card)return
+  trialSearch.value='';trialBtns[0].click()
+  card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'start'})
+ }
+}
+
 for(const key of ['trial','native']){
  const button=root.querySelector('#'+key+'-motion')
  const change=stop=>{
-  root.querySelectorAll('#pt-'+key+' img[data-file]').forEach(im=>{im.src=im.dataset.file+(stop?'.png':'.webp')})
+  root.querySelectorAll('#pt-'+key+' img[data-file]').forEach(im=>{im.src=im.dataset.file+(stop?'.png':'.'+(im.dataset.animation||'webp'))})
   button.setAttribute('aria-pressed',String(stop));button.textContent=stop?'애니메이션 재생':'정지 화면 보기'
  }
  button.onclick=()=>change(button.getAttribute('aria-pressed')!=='true')
