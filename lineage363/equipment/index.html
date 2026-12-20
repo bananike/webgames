@@ -956,7 +956,8 @@ function setCard(g,expanded){
  return card;
 }
 
-const searchable = rows.map((row) => normalize([row.ko,...setsFor(row).map(g=>g.name+" "+g.effect+" "+g.parts[g.ids.indexOf(row.item_id)]),row.groundAlias?.name,row.name,row.key,row.item_id,row.icon_id,row.slot,row.detail,row.type].join(" ")));
+const paxiterArmor = {"960401":"그랜드헤이븐 투구","960402":"에버크레스트 갑옷","960403":"에이트그로브 티셔츠","960404":"로우파인 망토","960405":"문라이즈 장갑","960406":"트라이제이드 가드","960407":"언더레이크 부츠"};
+const searchable = rows.map((row) => normalize([row.ko,paxiterArmor[row.item_id] ? paxiterArmor[row.item_id]+" 팍시테르 세트" : "",...setsFor(row).map(g=>g.name+" "+g.effect+" "+g.parts[g.ids.indexOf(row.item_id)]),row.groundAlias?.name,row.name,row.key,row.item_id,row.icon_id,row.slot,row.detail,row.type].join(" ")));
 function text(tag, value, className = "") {
   const element = document.createElement(tag);
   element.className = className;
@@ -1166,6 +1167,16 @@ function drawRow(row) {
   const name = row.ko || (!row.groundAlias?.floorOnly && row.groundAlias?.name);
   const label = text("th", name || "한국어명 미확인", name ? "item-name" : "item-name problem");
   label.scope = "row";
+  const pax = paxiterArmor[row.item_id];
+  if (pax) {
+    label.append(text("small","본섭 적용 예정 · "+pax,"secondary equip-effect"));
+    const links = text("small","","secondary");
+    const piece = text("a","장비 상세"); piece.href = "./everpass/#item-"+row.item_id;
+    const setLink = text("a","팍시테르 세트 효과"); setLink.href = "./everpass/#set";
+    links.append(piece," · ",setLink);
+    label.append(links);
+  }
+
   if(row.groundAlias) label.append(text("small","바닥 이름 · "+(row.groundAlias.floorOnly?row.groundAlias.name+" · ":"")+row.groundAlias.source,"secondary"));
   if (row.bless === 0 || row.bless === 2) {
     label.append(text("small", [row.bless === 0 ? "축복" : row.bless === 2 ? "저주" : ""].filter(Boolean).join(" · "), "secondary"));
