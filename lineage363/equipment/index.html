@@ -310,7 +310,19 @@ a.buyback-label{color:var(--gold)}
 #pets .pet-guide b{color:var(--mint);margin-right:7px}
 #pets .pt-head{flex-wrap:wrap;gap:8px}
 /* pet50-status */
-#pets .p50-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+#pets .p50-pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+#pets .p50-rabbit-card{padding:10px 0 14px;margin-bottom:12px;border-bottom:1px solid var(--border)}
+#pets .p50-rabbit-card figure{margin:0}
+#pets .p50-rabbit-card img{margin:0 auto}
+#pets .p50-rabbit-card figcaption{font-weight:bold;color:var(--gold)}
+@media(max-width:760px){
+ #pets #pet50-status .p50-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #pets #pet50-status .p50-rabbit{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:5px 12px}
+ #pets #pet50-status .p50-rabbit figure{display:contents}
+ #pets #pet50-status .p50-rabbit .actual-fx{grid-column:1;grid-row:1/4}
+ #pets #pet50-status .p50-rabbit .p50-label,#pets #pet50-status .p50-rabbit figcaption,#pets #pet50-status .p50-rabbit .p50-save{grid-column:2;margin:0;padding:0}
+ #pets #pet50-status .p50-rabbit .p50-save{display:flex;align-items:center;min-height:32px}
+}
 #pets .p50-save{display:inline-block;align-self:start;margin-top:auto;padding:9px 0 0;color:var(--gold);font-size:14px;font-weight:bold}
 #pets .p50-example{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:12px;background:var(--panel);padding:12px;min-width:0}
 #pets .p50-label,#pets .p50-wait{display:flex;align-items:center;justify-content:space-between;gap:5px 12px;flex-wrap:wrap}
@@ -726,7 +738,7 @@ a.buyback-label{color:var(--gold)}
 <details class="d-missing"><summary>개별 그림을 찾지 못한 외형 14개</summary><ul><li data-gfx='8543'>자이언트 <small>#8543</small></li><li data-gfx='8544'>자이언트 <small>#8544</small></li><li data-gfx='8546'>자이언트 <small>#8546</small></li><li data-gfx='9684'>노랑 <small>#9684</small></li><li data-gfx='9679'>드레이크 <small>#9679</small></li><li data-gfx='8601'>사이클롭스 <small>#8601</small></li><li data-gfx='8603'>사이클롭스 <small>#8603</small></li><li data-gfx='8697'>사이클롭스 <small>#8697</small></li><li data-gfx='8748'>에틴 <small>#8748</small></li><li data-gfx='8749'>에틴 <small>#8749</small></li><li data-gfx='8750'>에틴 <small>#8750</small></li><li data-gfx='8694'>인어 <small>#8694</small></li><li data-gfx='8695'>인어 <small>#8695</small></li><li data-gfx='8696'>인어 <small>#8696</small></li></ul></details></section>
 <!-- dolls:end -->
 <section id="pets" hidden aria-labelledby="petTitle">
-<h2 id="petTitle">진화펫 기술</h2><a style="display:block;color:#ffce89;background:#232b25;border:1px solid #78633e;border-radius:9px;padding:12px 15px;margin:10px 0" href="./pet-plan.html">진화펫 17종 · 본섭 효과와 연출 기획서 →</a><p class="pet-guide" data-pet-revision="202612191034">하이 캣은 기존 연출을 유지합니다. 캥거루의 선버스트는 미리보기이며, 나머지 15종은 지정 대기 중입니다.</p><div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-trial">50레벨 기술</button><button type="button" aria-controls="pt-native" aria-pressed="false">기본 기술</button></div>
+<h2 id="petTitle">진화펫 기술</h2><a style="display:block;color:#ffce89;background:#232b25;border:1px solid #78633e;border-radius:9px;padding:12px 15px;margin:10px 0" href="./pet-plan.html">진화펫 17종 · 본섭 효과와 연출 기획서 →</a><p class="pet-guide" data-pet-revision="202612191034">하이 캣은 기존 연출을 유지합니다. 캥거루의 선버스트와 하이 래빗의 아이스 랜스는 변경 미리보기입니다. 나머지 14종은 지정 대기 중입니다.</p><div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-trial">50레벨 기술</button><button type="button" aria-controls="pt-native" aria-pressed="false">기본 기술</button></div>
 <div id="pt-trial">
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="cat-violet" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 0 1 0 0  0 1 0 0 0  0 0 0 1 0"/></filter></defs></svg><div class="pt-head"><h2>50레벨 펫 17종 · 연출 지정 현황</h2><button id="trial-motion" type="button">정지 화면 보기</button></div>
 <!-- pet50-status:start -->
@@ -742,8 +754,13 @@ a.buyback-label{color:var(--gold)}
 <figure><div class="actual-fx"><img alt="불꽃의 캥거루에 지정한 선버스트 미리보기" src="pet-fx/1811.gif" data-file="pet-fx/1811" data-animation="gif"></div><figcaption><b>선버스트</b> · 본섭 폭발 펀치에는 현재 파이널 번이 표시됩니다.</figcaption></figure>
 <a class="p50-save" href="pet-fx/1811.gif" download="캥거루-선버스트.gif" aria-label="캥거루 선버스트 GIF 저장">GIF 저장 ↓</a>
 </div>
+<div class="p50-example p50-preview p50-rabbit" data-pet="하이 래빗">
+<div class="p50-label"><h3>하이 래빗</h3><span>미리보기</span></div>
+<figure><div class="actual-fx" data-zoom-label="하이 래빗 · 아이스 랜스 미리보기"><img alt="하이 래빗에 지정한 아이스 랜스 미리보기" src="pet-fx/756.gif" data-file="pet-fx/756" data-animation="gif"></div><figcaption><b>아이스 랜스</b> · 현재 본섭 기술은 블리자드입니다.</figcaption></figure>
+<a class="p50-save" href="pet-fx/756.gif" download="하이래빗-아이스랜스.gif" aria-label="하이 래빗 아이스 랜스 GIF 저장">GIF 저장 ↓</a>
 </div>
-<div class="p50-wait"><h3>연출 지정 대기 <span>15종</span></h3><p>이름 옆은 현재 기술입니다. 펫을 누르면 본섭 효과를 볼 수 있습니다.</p></div>
+</div>
+<div class="p50-wait"><h3>연출 지정 대기 <span>14종</span></h3><p>이름 옆은 현재 기술입니다. 펫을 누르면 본섭 효과를 볼 수 있습니다.</p></div>
 <ul class="p50-list">
 <li><button type="button" class="p50-jump" data-pet="하이 폭스"><strong>하이 폭스</strong><span>파이어볼</span></button></li>
 <li><button type="button" class="p50-jump" data-pet="골드 드래곤"><strong>골드 드래곤</strong><span>파이어 스톰</span></button></li>
@@ -755,7 +772,6 @@ a.buyback-label{color:var(--gold)}
 <li><button type="button" class="p50-jump" data-pet="하이 베어"><strong>하이 베어</strong><span>대지 진동</span></button></li>
 <li><button type="button" class="p50-jump" data-pet="하이 콜리"><strong>하이 콜리</strong><span>폭풍의 포효</span></button></li>
 <li><button type="button" class="p50-jump" data-pet="하이 세인트버나드"><strong>하이 세인트버나드</strong><span>심판의 낙뢰</span></button></li>
-<li><button type="button" class="p50-jump" data-pet="하이 래빗"><strong>하이 래빗</strong><span>블리자드</span></button></li>
 <li><button type="button" class="p50-jump" data-pet="하이 라쿤"><strong>하이 라쿤</strong><span>바위창</span></button></li>
 <li><button type="button" class="p50-jump" data-pet="배틀 타이거"><strong>배틀 타이거</strong><span>맹호열조</span></button></li>
 <li><button type="button" class="p50-jump" data-pet="진돗개"><strong>진돗개</strong><span>백랑의 송곳니</span></button></li>
@@ -780,7 +796,7 @@ a.buyback-label{color:var(--gold)}
 <div class="trial-card" data-kind="광역"><header><h3>하이 베어</h3><span>광역</span></header><figure class="pet-map"><div class="actual-fx"><img alt="어스 퀘이크" src="pet-fx/1812.webp" data-file="pet-fx/1812"></div><figcaption>어스 퀘이크</figcaption></figure><h4>대지 진동</h4><div class="trial-stats"><strong>물리 65 · 주변 32</strong><span>재사용 30초</span></div><p>펫이 땅을 내려칩니다. 주 대상과 펫 주변 2칸 안의 적이 피해를 받습니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet7">영상과 기술 설명 →</a></div>
 <div class="trial-card" data-kind="광역"><header><h3>하이 콜리</h3><span>광역</span></header><p class="effect-name" style="color:#a3cabc">사용 효과 · 토네이도</p><h4>폭풍의 포효</h4><div class="trial-stats"><strong>마법 40</strong><span>재사용 24초</span></div><p>콜리 주변 2칸 안에서 교전 중인 적에게 각각 마법 피해 40을 줍니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet8">기술 동작과 범위 →</a></div>
 <div class="trial-card" data-kind="단일"><header><h3>하이 세인트버나드</h3><span>단일</span></header><p class="effect-name" style="color:#a3cabc">사용 효과 · 콜 라이트닝</p><h4>심판의 낙뢰</h4><div class="trial-stats"><strong>마법 45 / 65</strong><span>재사용 20초</span></div><p>6칸 안의 적에게 낙뢰를 떨어뜨립니다. 주인의 체력이 절반 이하라면 피해가 65로 오릅니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet13">기술 동작과 범위 →</a></div>
-<div class="trial-card" data-kind="광역"><header><h3>하이 래빗</h3><span>광역</span></header><p class="effect-name" style="color:#a3cabc">사용 효과 · 얼음여왕 · 블리자드</p><h4>블리자드</h4><div class="trial-stats"><strong>마법 48 / 78 · 주변 24</strong><span>재사용 24초</span></div><p>5칸 안의 적을 중심으로 1칸에 눈보라가 몰아칩니다. 주 대상의 체력이 35% 이하면 주 피해가 78로 오릅니다. <small>하이 래빗 전용 눈보라 효과가 대상 위치에 한 번 나타납니다.</small></p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet14">기술 동작과 범위 →</a></div>
+<div class="trial-card" data-kind="광역"><header><h3>하이 래빗</h3><span>광역</span></header><p class="effect-name" style="color:#a3cabc">현재 본섭 효과 · 얼음여왕 · 블리자드</p><div class="p50-rabbit-card"><figure class="pet-map"><div class="actual-fx" data-zoom-label="하이 래빗 · 아이스 랜스 미리보기"><img alt="하이 래빗에 지정한 아이스 랜스 미리보기" src="pet-fx/756.gif" data-file="pet-fx/756" data-animation="gif"></div><figcaption>아이스 랜스 · 변경 미리보기</figcaption></figure><a class="p50-save" href="pet-fx/756.gif" download="하이래빗-아이스랜스.gif" aria-label="하이 래빗 아이스 랜스 GIF 저장">GIF 저장 ↓</a></div><h4>블리자드</h4><div class="trial-stats"><strong>마법 48 / 78 · 주변 24</strong><span>재사용 24초</span></div><p>5칸 안의 적을 중심으로 1칸에 눈보라가 몰아칩니다. 주 대상의 체력이 35% 이하면 주 피해가 78로 오릅니다. <small>하이 래빗 전용 눈보라 효과가 대상 위치에 한 번 나타납니다.</small></p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet14">기술 동작과 범위 →</a></div>
 <div class="trial-card" data-kind="단일"><header><h3>하이 라쿤</h3><span>단일</span></header><figure class="pet-map"><div class="actual-fx"><img alt="스탈락" src="pet-fx/1801.webp" data-file="pet-fx/1801"></div><figcaption>스탈락</figcaption></figure><h4>바위창</h4><div class="trial-stats"><strong>마법 65</strong><span>재사용 28초</span></div><p>3칸 안의 적 한 마리에게 바위창을 날려 마법 피해 65를 줍니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet9">영상과 기술 설명 →</a></div>
 <div class="trial-card" data-kind="단일"><header><h3>배틀 타이거</h3><span>단일</span></header><p class="effect-name" style="color:#a3cabc">사용 효과 · 스매시</p><h4>맹호열조</h4><div class="trial-stats"><strong>마법 60 / 75</strong><span>재사용 24초</span></div><p>4칸 안의 적 한 마리를 공격합니다. 1~2칸에서 60, 3~4칸에서 75의 피해를 줍니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet15">기술 동작과 범위 →</a></div>
 <div class="trial-card" data-kind="단일"><header><h3>진돗개</h3><span>단일</span></header><figure class="pet-map"><div class="actual-fx"><img alt="가드 브레이크" src="pet-fx/6508.webp" data-file="pet-fx/6508"></div><figcaption>가드 브레이크</figcaption></figure><h4>백랑의 송곳니</h4><div class="trial-stats"><strong>마법 58</strong><span>재사용 28초</span></div><p>4칸 안의 적 한 마리를 공격해 마법 피해 58을 줍니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet16">영상과 기술 설명 →</a></div>
@@ -840,7 +856,7 @@ dlg.onclose=()=>stage.replaceChildren()
 dlg.onclick=e=>{if(e.target===dlg)dlg.close()}
 root.querySelectorAll('figure .actual-fx').forEach(box=>{
 const card=box.closest('.trial-card,.native-card,.p50-example'),skill=box.closest('.native-spell')?.querySelector('strong')||card.querySelector('h4,figcaption b')
-const title=card.querySelector('h3').textContent+' · '+skill.textContent+(card.classList.contains('p50-preview')?' 미리보기':'')
+const title=box.dataset.zoomLabel||(card.querySelector('h3').textContent+' · '+skill.textContent+(card.classList.contains('p50-preview')?' 미리보기':''))
 box.tabIndex=0;box.setAttribute('role','button');box.setAttribute('aria-label',title+' 효과 확대')
 box.onclick=()=>{
 dlg.querySelector('strong').textContent=title
