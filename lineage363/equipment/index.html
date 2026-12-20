@@ -310,19 +310,20 @@ a.buyback-label{color:var(--gold)}
 #pets .pet-guide b{color:var(--mint);margin-right:7px}
 #pets .pt-head{flex-wrap:wrap;gap:8px}
 /* pet50-status */
-#pets .p50-pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+#pets .p50-pair{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0 18px}
 #pets .p50-rabbit-card{padding:10px 0 14px;margin-bottom:12px;border-bottom:1px solid var(--border)}
 #pets .p50-rabbit-card figure{margin:0}
 #pets .p50-rabbit-card img{margin:0 auto}
 #pets .p50-rabbit-card figcaption{font-weight:bold;color:var(--gold)}
-@media(max-width:760px){
- #pets #pet50-status .p50-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
- #pets #pet50-status .p50-rabbit{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:5px 12px}
- #pets #pet50-status .p50-rabbit figure{display:contents}
- #pets #pet50-status .p50-rabbit .actual-fx{grid-column:1;grid-row:1/4}
- #pets #pet50-status .p50-rabbit .p50-label,#pets #pet50-status .p50-rabbit figcaption,#pets #pet50-status .p50-rabbit .p50-save{grid-column:2;margin:0;padding:0}
- #pets #pet50-status .p50-rabbit .p50-save{display:flex;align-items:center;min-height:32px}
-}
+@media(max-width:1000px){#pets #pet50-status .p50-pair{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#pets .p50-fox-card{margin:10px 0 12px;padding-bottom:10px;border-bottom:1px solid var(--border)}
+#pets .p50-fox-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#pets .p50-fox-compare figure{margin:0}
+#pets .p50-fox-compare figcaption{font-weight:bold;justify-content:center;text-align:center;word-break:keep-all}
+#pets .p50-fox-compare figure:last-child figcaption{color:var(--gold)}
+#pets .p50-fox-files{display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:center;margin-top:6px}
+#pets .p50-fox-files a{font-size:13px;color:var(--gold);font-weight:bold;padding:6px 0}
+#pets .p50-fox-files .p50-breath{color:var(--sub);font-weight:normal}
 #pets .p50-save{display:inline-block;align-self:start;margin-top:auto;padding:9px 0 0;color:var(--gold);font-size:14px;font-weight:bold}
 #pets .p50-example{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:12px;background:var(--panel);padding:12px;min-width:0}
 #pets .p50-label,#pets .p50-wait{display:flex;align-items:center;justify-content:space-between;gap:5px 12px;flex-wrap:wrap}
@@ -738,7 +739,7 @@ a.buyback-label{color:var(--gold)}
 <details class="d-missing"><summary>개별 그림을 찾지 못한 외형 14개</summary><ul><li data-gfx='8543'>자이언트 <small>#8543</small></li><li data-gfx='8544'>자이언트 <small>#8544</small></li><li data-gfx='8546'>자이언트 <small>#8546</small></li><li data-gfx='9684'>노랑 <small>#9684</small></li><li data-gfx='9679'>드레이크 <small>#9679</small></li><li data-gfx='8601'>사이클롭스 <small>#8601</small></li><li data-gfx='8603'>사이클롭스 <small>#8603</small></li><li data-gfx='8697'>사이클롭스 <small>#8697</small></li><li data-gfx='8748'>에틴 <small>#8748</small></li><li data-gfx='8749'>에틴 <small>#8749</small></li><li data-gfx='8750'>에틴 <small>#8750</small></li><li data-gfx='8694'>인어 <small>#8694</small></li><li data-gfx='8695'>인어 <small>#8695</small></li><li data-gfx='8696'>인어 <small>#8696</small></li></ul></details></section>
 <!-- dolls:end -->
 <section id="pets" hidden aria-labelledby="petTitle">
-<h2 id="petTitle">진화펫 기술</h2><a style="display:block;color:#ffce89;background:#232b25;border:1px solid #78633e;border-radius:9px;padding:12px 15px;margin:10px 0" href="./pet-plan.html">진화펫 17종 · 본섭 효과와 연출 기획서 →</a><p class="pet-guide" data-pet-revision="202612191034">하이 캣은 기존 연출을 유지합니다. 캥거루의 선버스트와 하이 래빗의 아이스 랜스는 변경 미리보기입니다. 나머지 14종은 지정 대기 중입니다.</p><div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-trial">50레벨 기술</button><button type="button" aria-controls="pt-native" aria-pressed="false">기본 기술</button></div>
+<h2 id="petTitle">진화펫 기술</h2><a style="display:block;color:#ffce89;background:#232b25;border:1px solid #78633e;border-radius:9px;padding:12px 15px;margin:10px 0" href="./pet-plan.html">진화펫 17종 · 본섭 효과와 연출 기획서 →</a><p class="pet-guide" data-pet-revision="202612191034">하이 캣은 기존 연출을 유지합니다. 불꽃의 캥거루는 선버스트, 하이 래빗은 아이스 랜스, 하이 폭스는 파이어 월을 미리 볼 수 있습니다. 나머지 13종은 지정 대기 중입니다.</p><div class="pet-switch" role="group" aria-label="기술 종류"><button type="button" aria-pressed="true" aria-controls="pt-trial">50레벨 기술</button><button type="button" aria-controls="pt-native" aria-pressed="false">기본 기술</button></div>
 <div id="pt-trial">
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="cat-violet" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 0 1 0 0  0 1 0 0 0  0 0 0 1 0"/></filter></defs></svg><div class="pt-head"><h2>50레벨 펫 17종 · 연출 지정 현황</h2><button id="trial-motion" type="button">정지 화면 보기</button></div>
 <!-- pet50-status:start -->
@@ -759,10 +760,14 @@ a.buyback-label{color:var(--gold)}
 <figure><div class="actual-fx" data-zoom-label="하이 래빗 · 아이스 랜스 미리보기"><img alt="하이 래빗에 지정한 아이스 랜스 미리보기" src="pet-fx/756.gif" data-file="pet-fx/756" data-animation="gif"></div><figcaption><b>아이스 랜스</b> · 현재 본섭 기술은 블리자드입니다.</figcaption></figure>
 <a class="p50-save" href="pet-fx/756.gif" download="하이래빗-아이스랜스.gif" aria-label="하이 래빗 아이스 랜스 GIF 저장">GIF 저장 ↓</a>
 </div>
+<div class="p50-example p50-preview p50-fox" data-pet="하이 폭스">
+<div class="p50-label"><h3>하이 폭스</h3><span>미리보기</span></div>
+<figure><div class="actual-fx" data-zoom-label="하이 폭스 · 파이어 월 미리보기"><img alt="하이 폭스에 지정한 파이어 월 미리보기" src="pet-fx/168.gif" data-file="pet-fx/168" data-animation="gif"></div><figcaption><b>파이어 월</b> · 현재 본섭 기술은 파이어볼입니다.</figcaption></figure>
+<a class="p50-save" href="pet-fx/168.gif" download="하이폭스-파이어월.gif" aria-label="하이 폭스 파이어 월 GIF 저장">GIF 저장 ↓</a>
 </div>
-<div class="p50-wait"><h3>연출 지정 대기 <span>14종</span></h3><p>이름 옆은 현재 기술입니다. 펫을 누르면 본섭 효과를 볼 수 있습니다.</p></div>
+</div>
+<div class="p50-wait"><h3>연출 지정 대기 <span>13종</span></h3><p>이름 옆은 현재 기술입니다. 펫을 누르면 본섭 효과를 볼 수 있습니다.</p></div>
 <ul class="p50-list">
-<li><button type="button" class="p50-jump" data-pet="하이 폭스"><strong>하이 폭스</strong><span>파이어볼</span></button></li>
 <li><button type="button" class="p50-jump" data-pet="골드 드래곤"><strong>골드 드래곤</strong><span>파이어 스톰</span></button></li>
 <li><button type="button" class="p50-jump" data-pet="하이 비글"><strong>하이 비글</strong><span>이럽션</span></button></li>
 <li><button type="button" class="p50-jump" data-pet="하이 울프"><strong>하이 울프</strong><span>갑옷 관통</span></button></li>
@@ -785,7 +790,7 @@ a.buyback-label{color:var(--gold)}
 <p><b>전투 기준</b> 피해는 감면 전 수치입니다. 보스에게는 피해가 절반이며 둔화가 걸리지 않습니다. 공격 기술은 같은 주인의 펫끼리 6초의 대기 시간을 공유합니다.</p></div></details>
 <div class="pt-tools"><input type="search" aria-label="펫 이름 또는 기술 검색" placeholder="펫 이름 또는 기술명"><div role="group" aria-label="공격 범위"><button type="button" aria-pressed="true">전체</button><button type="button" aria-pressed="false">단일</button><button type="button" aria-pressed="false">광역</button><button type="button" aria-pressed="false">반사</button></div><output aria-live="polite">17종</output></div>
 <div class="trial-grid"><div class="trial-card" data-kind="광역"><header><h3>하이 캣</h3><span>광역</span></header><figure class="pet-map"><div class="actual-fx"><img style="filter:url(#cat-violet)" alt="캣 터치 효과 미리보기 · 보라색 1.6배" src="pet-fx/13032.webp" data-file="pet-fx/13032"></div><figcaption>캣 터치 효과 미리보기 · 보라색 1.6배</figcaption></figure><h4>캣 터치</h4><div class="trial-stats"><strong>마법 60 · 주변 30</strong><span>재사용 22초</span></div><p>4칸 안의 적에게 마법 피해 60을 주고, 대상 주변 1칸의 적에게 30을 줍니다. </p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet11">영상과 기술 설명 →</a></div>
-<div class="trial-card" data-kind="광역"><header><h3>하이 폭스</h3><span>광역</span></header><figure class="pet-map"><div class="actual-fx"><img alt="파이어볼" src="pet-fx/171.webp" data-file="pet-fx/171"></div><figcaption>파이어볼</figcaption></figure><h4>파이어볼</h4><div class="trial-stats"><strong>마법 54 · 주변 27</strong><span>재사용 24초</span></div><p>6칸 안의 적에게 불덩이를 날립니다. 적중한 대상에게 마법 피해 54를 주고 주변 2칸 안의 적에게 27을 줍니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet1">영상과 기술 설명 →</a></div>
+<div class="trial-card" data-kind="광역"><header><h3>하이 폭스</h3><span>광역</span></header><div class="p50-fox-card"><div class="p50-fox-compare"><figure class="pet-map"><div class="actual-fx"><img alt="파이어볼" src="pet-fx/171.webp" data-file="pet-fx/171"></div><figcaption>본섭 · 파이어볼</figcaption></figure><figure class="pet-map"><div class="actual-fx" data-zoom-label="하이 폭스 · 파이어 월 미리보기"><img alt="하이 폭스에 지정한 파이어 월 미리보기" src="pet-fx/168.gif" data-file="pet-fx/168" data-animation="gif"></div><figcaption>미리보기 · 파이어 월</figcaption></figure></div><div class="p50-fox-files"><a class="p50-save" href="pet-fx/168.gif" download="하이폭스-파이어월.gif" aria-label="하이 폭스 파이어 월 GIF 저장">파이어 월 GIF 저장 ↓</a><a class="p50-breath" href="pet-fx/168-breath.gif" download="하이폭스-파이어월-유지.gif" aria-label="하이 폭스 파이어 월 유지 동작 GIF 저장">유지 동작 GIF 저장 ↓</a></div></div><h4>파이어볼</h4><div class="trial-stats"><strong>마법 54 · 주변 27</strong><span>재사용 24초</span></div><p>6칸 안의 적에게 불덩이를 날립니다. 적중한 대상에게 마법 피해 54를 주고 주변 2칸 안의 적에게 27을 줍니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet1">영상과 기술 설명 →</a></div>
 <div class="trial-card" data-kind="광역"><header><h3>골드 드래곤</h3><span>광역</span></header><figure class="pet-map"><div class="actual-fx"><img alt="파이어 스톰" src="pet-fx/1819.webp" data-file="pet-fx/1819"></div><figcaption>파이어 스톰</figcaption></figure><h4>파이어 스톰</h4><div class="trial-stats"><strong>마법 66 · 주변 34</strong><span>재사용 30초</span></div><p>6칸 안의 적을 중심으로 화염 폭풍을 일으킵니다. 대상에게 66, 주변 2칸의 적에게 34의 피해를 줍니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet12">영상과 기술 설명 →</a></div>
 <div class="trial-card" data-kind="광역"><header><h3>불꽃의 캥거루</h3><span>광역</span></header><p class="effect-name" style="color:#a3cabc">사용 효과 · 파이널 번</p><h4>폭발 펀치</h4><div class="trial-stats"><strong>물리 60 · 주변 36</strong><span>재사용 30초</span></div><p>2칸 안의 적을 주먹으로 치고, 맞은 적 주변 2칸에 폭발 피해를 줍니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet6">기술 동작과 범위 →</a></div>
 <div class="trial-card" data-kind="단일"><header><h3>하이 비글</h3><span>단일</span></header><p class="effect-name" style="color:#a3cabc">사용 효과 · 땅의 대정령 · 낙석</p><h4>이럽션</h4><div class="trial-stats"><strong>마법 55 / 70</strong><span>재사용 24초</span></div><p>적에게 낙석이 떨어집니다. 3칸 이내에서는 55, 4~5칸에서는 70의 피해를 줍니다.</p><a class="fx-detail" style="display:inline-block;color:#a3cabc;padding:8px 0" href="./pet-plan.html?v=121914#pet10">기술 동작과 범위 →</a></div>
