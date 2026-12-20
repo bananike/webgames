@@ -956,7 +956,7 @@ function setCard(g,expanded){
  return card;
 }
 
-const paxiterArmor = {"960401":"그랜드헤이븐 투구","960402":"에버크레스트 갑옷","960403":"에이트그로브 티셔츠","960404":"로우파인 망토","960405":"문라이즈 장갑","960406":"트라이제이드 가드","960407":"언더레이크 부츠"};
+const paxiterArmor = {"960401":"마그노포트 투구","960402":"페렌니스 갑옷","960403":"옥토넴 티셔츠","960404":"수브핀 망토","960405":"루노르타 장갑","960406":"트리젬마 가드","960407":"수블로타 부츠"};
 const searchable = rows.map((row) => normalize([row.ko,paxiterArmor[row.item_id] ? paxiterArmor[row.item_id]+" 팍시테르 세트" : "",...setsFor(row).map(g=>g.name+" "+g.effect+" "+g.parts[g.ids.indexOf(row.item_id)]),row.groundAlias?.name,row.name,row.key,row.item_id,row.icon_id,row.slot,row.detail,row.type].join(" ")));
 function text(tag, value, className = "") {
   const element = document.createElement(tag);
